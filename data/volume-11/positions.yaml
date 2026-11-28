@@ -30,7 +30,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-sisters-breakfast"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v11-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
@@ -61,7 +61,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-norn-moves-in"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v11-02"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
@@ -74,7 +74,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-norn-moves-in"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v11-02"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
@@ -123,7 +123,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-ginger-rejoins-zanoba"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v11-interlude"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"

@@ -525,6 +525,19 @@ places:
     kind: "landmark"
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/Rikarisu_City"
+  - id: "sharia-workshop-cabin"
+    name:
+      en-US: "Workshop Cabin"
+      pt-BR: "Cabana da Oficina"
+    description:
+      en-US: "A small cabin outside the walls of Sharia. The marker gives an approximate location in the outskirts."
+      pt-BR: "Uma pequena cabana fora dos muros de Sharia. O marcador indica uma posição aproximada nos arredores."
+    point:
+      - 0.179
+      - 0.154
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_15/Summary#Chapter_6:_Preparations"
 areas:
   - id: roa-surroundings
     name:
@@ -1598,6 +1611,27 @@ areas:
         - 0.15686
       - - 0.102
         - 0.14314
+  - id: "sharia-northeast-forest"
+    name:
+      en-US: "Abandoned Village and Forest near Sharia"
+      pt-BR: "Aldeia Abandonada e Floresta perto de Sharia"
+    polygon:
+      - - 0.174
+        - 0.097
+      - - 0.18
+        - 0.092
+      - - 0.185
+        - 0.089
+      - - 0.193
+        - 0.084
+      - - 0.199
+        - 0.091
+      - - 0.197
+        - 0.102
+      - - 0.186
+        - 0.107
+      - - 0.175
+        - 0.104
 characters:
   - id: "laws"
     name:
@@ -2184,6 +2218,61 @@ characters:
       en-US: "Timothy Britz"
       pt-BR: "Timothy Britz"
     wiki: "https://mushokutensei.fandom.com/wiki/Timothy_Britts"
+  - id: "georg"
+    name:
+      en-US: "Georg"
+      pt-BR: "Georg"
+    wiki: "https://mushokutensei.fandom.com/wiki/Georg"
+  - id: "richard-moanarius"
+    name:
+      en-US: "Richard Moanarius"
+      pt-BR: "Richard Moanarius"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_15/Summary#Extra_Chapter:_A_Wild_Blade_Finds_Its_Sheath"
+  - id: "jacqueline"
+    name:
+      en-US: "Jacqueline"
+      pt-BR: "Jacqueline"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Jacqueline"
+  - id: "beethove-tovetha"
+    name:
+      en-US: "Beethove Tovetha"
+      pt-BR: "Beethove Tovetha"
+    wiki: "https://mushokutensei.fandom.com/wiki/Beethove_Tovetha"
+  - id: "clearnight"
+    name:
+      en-US: "Clearnight"
+      pt-BR: "Clearnight"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Clearnight_of_Thunder"
+  - id: "dotbath"
+    name:
+      en-US: "Dotbath"
+      pt-BR: "Dotbath"
+    wiki: "https://mushokutensei.fandom.com/wiki/Dotbath"
+  - id: "trophymus"
+    name:
+      en-US: "Trophymus"
+      pt-BR: "Trophymus"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Trophimus_of_Wave"
+  - id: "harkenmail"
+    name:
+      en-US: "Harkenmail"
+      pt-BR: "Harkenmail"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Harkenmail_of_Life"
+  - id: "gall-earthquake"
+    name:
+      en-US: "Gall of Great Earthquake"
+      pt-BR: "Gall do Grande Terremoto"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Gall_of_Earthquake"
+  - id: "furiasfile"
+    name:
+      en-US: "Furiasfile"
+      pt-BR: "Furiasfile"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Furiousful_of_Fury"
+  - id: "paltempt"
+    name:
+      en-US: "Paltempt"
+      pt-BR: "Paltempt"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Paramount_of_Darkness"
 territories:
   - id: "asura-kingdom"
     name:

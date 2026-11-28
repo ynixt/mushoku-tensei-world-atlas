@@ -485,6 +485,70 @@ test('volume 14 follows the fortress visit and the expedition without revealing 
   assert.deepEqual(location('v14-extra', 'ghislaine'), ['estimated', 'sword-sanctuary-surroundings'])
 })
 
+test('volume 15 follows the present-day diary readings, the move from the Sword Sanctuary, and the extra chapter', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const location = (id, character) => {
+    const item = at(id).positions.find(position => position.character === character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.ok(at('v14-11').moment.order < at('v15-01').moment.order)
+  assert.deepEqual(location('v15-01', 'rudeus'), ['confirmed', 'sharia-greyrat-house'])
+  assert.equal(location('v15-01', 'rudeus-future'), undefined)
+  assert.deepEqual(location('v15-02', 'aisha'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v15-03', 'norn'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v15-04', 'nanahoshi'), ['confirmed', 'chaos-breaker'])
+  assert.deepEqual(location('v15-04', 'eris'), ['estimated', 'sword-sanctuary-surroundings'])
+  assert.deepEqual(location('v15-05', 'eris'), ['confirmed', 'holy-land-of-swords'])
+  assert.equal(location('v15-06', 'eris'), undefined)
+  assert.deepEqual(location('v15-06', 'cliff'), ['confirmed', 'sharia-workshop-cabin'])
+  assert.deepEqual(location('v15-07', 'ginger'), ['confirmed', 'sharia-surroundings'])
+  assert.deepEqual(location('v15-08', 'orsted'), ['confirmed', 'sharia-northeast-forest'])
+  assert.equal(location('v15-08', 'nanahoshi'), undefined)
+  assert.deepEqual(location('v15-09', 'eris'), ['confirmed', 'sharia-northeast-forest'])
+  assert.deepEqual(location('v15-10', 'ghislaine'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v15-11', 'ghislaine'), ['confirmed', 'sharia-surroundings'])
+  assert.deepEqual(location('v15-12', 'orsted'), ['confirmed', 'sharia-workshop-cabin'])
+  assert.deepEqual(location('v15-13', 'eris'), ['confirmed', 'sharia-workshop-cabin'])
+  assert.equal(location('v15-10', 'richard-moanarius'), undefined)
+  assert.deepEqual(location('v15-extra', 'richard-moanarius'), ['confirmed', 'sharia-greyrat-house'])
+  assert.ok(at('v15-09').moment.order < at('v15-extra').moment.order)
+  assert.ok(at('v15-extra').moment.order < at('v15-11').moment.order)
+})
+
+test('volume 16 follows the guardian beast, the Library Labyrinth visit, and the departure from Sharia', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => at(id).positions.find(item => item.character === character)
+  const location = (id, character) => {
+    const item = position(id, character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.ok(at('v15-13').moment.order < at('v16-01').moment.order)
+  assert.deepEqual(location('v16-01', 'zanoba'), ['confirmed', 'sharia-workshop-cabin'])
+  assert.equal(position('v16-01', 'sacred-beast'), undefined)
+  assert.deepEqual(location('v16-02', 'sacred-beast'), ['confirmed', 'sharia-greyrat-house'])
+  assert.equal(position('v16-02', 'sacred-beast').alias.name['pt-BR'], 'Léo')
+  assert.deepEqual(location('v16-03', 'luke'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v16-04', 'sacred-beast'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v16-05', 'nanahoshi'), ['confirmed', 'chaos-breaker'])
+  assert.deepEqual(location('v16-06', 'ariel'), ['confirmed', 'sharia-surroundings'])
+  assert.equal(position('v16-06', 'beethove-tovetha'), undefined)
+  assert.deepEqual(location('v16-07', 'beethove-tovetha'), ['confirmed', 'demon-continent'])
+  assert.deepEqual(location('v16-07', 'ariel'), ['confirmed', 'demon-continent'])
+  assert.deepEqual(location('v16-08', 'ariel'), ['confirmed', 'chaos-breaker'])
+  assert.deepEqual(location('v16-08', 'clearnight'), ['confirmed', 'chaos-breaker'])
+  assert.deepEqual(location('v16-09', 'ellemoi'), ['confirmed', 'sharia-surroundings'])
+  assert.deepEqual(location('v16-09', 'roxy'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v16-extra', 'ghislaine'), ['confirmed', 'sharia'])
+  assert.deepEqual(location('v16-extra', 'elinalise'), ['confirmed', 'sharia'])
+  assert.ok(at('v16-extra').moment.order < at('v16-09').moment.order)
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [

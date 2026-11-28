@@ -694,7 +694,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-wedding-reception"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v10-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
@@ -707,7 +707,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-wedding-reception"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v10-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"

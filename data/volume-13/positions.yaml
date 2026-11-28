@@ -178,7 +178,7 @@
   target: "area"
   geometry: "neris-region"
   from: "ranoa-roxy-special-class"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v13-02"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
@@ -191,7 +191,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-roxy-special-class"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v13-02"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
@@ -204,7 +204,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-lucy-with-suzanne"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v13-05"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
@@ -289,7 +289,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-aisha-adopts-treant"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v13-04"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
@@ -365,7 +365,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-water-king-lesson"
-  through: "sword-sanctuary-eris-sword-king"
+  through: "sharia-asura-party-departure"
   revealed: "v13-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
