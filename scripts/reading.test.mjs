@@ -268,6 +268,69 @@ test('volume 7 tracks Counter Arrow, the search for Rudeus, and the university c
   assert.equal(council.characters.find(character => character.id === 'sylphiette').name['pt-BR'], 'Fitz')
 })
 
+test('volume 8 follows the move to Ranoa, Juliette’s arrival, and the island farewell', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => at(id).positions.find(item => item.character === character)
+  const location = (id, character) => {
+    const item = position(id, character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.deepEqual(location('v7-epilogue', 'rudeus'), ['estimated', 'basherant-region'])
+  assert.deepEqual(location('v8-01', 'rudeus'), ['confirmed', 'pipin'])
+  assert.deepEqual(location('v8-01', 'soldat'), ['confirmed', 'pipin'])
+  assert.equal(location('v8-02', 'soldat'), undefined)
+  assert.deepEqual(location('v8-02', 'jenius'), ['confirmed', 'ranoa-academy'])
+  assert.equal(position('v8-02', 'sylphiette').alias.name['en-US'], 'Fitz')
+  assert.deepEqual(location('v8-sylphiette-1', 'sylphiette'), ['confirmed', 'sharia'])
+  assert.equal(position('v8-sylphiette-1', 'sylphiette').alias, undefined)
+  assert.equal(position('v8-04', 'sylphiette').alias.name['pt-BR'], 'Fitz')
+  assert.equal(location('v8-05', 'juliette'), undefined)
+  assert.deepEqual(location('v8-06', 'juliette'), ['confirmed', 'sharia'])
+  assert.deepEqual(location('v8-07', 'juliette'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v8-08', 'linia'), ['confirmed', 'ranoa-academy'])
+  assert.equal(location('v8-sylphiette-2', 'badigadi'), undefined)
+  assert.deepEqual(location('v8-epilogue', 'badigadi'), ['confirmed', 'ogre-island'])
+  assert.equal(position('v8-epilogue', 'badigadi').alias.name['pt-BR'], 'Hóspede de seis braços')
+  assert.deepEqual(location('v8-epilogue', 'juliette'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v8-extra', 'juliette'), ['confirmed', 'ranoa-academy'])
+  assert.equal(location('v8-extra', 'badigadi'), undefined)
+  assert.deepEqual(location('v8-extra', 'zenith'), ['estimated', 'rapan-surroundings'])
+})
+
+test('volume 9 follows the school term, the Hail Forest trip and the Sword Sanctuary flashback', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => at(id).positions.find(item => item.character === character)
+  const location = (id, character) => {
+    const item = position(id, character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.deepEqual(location('v9-01', 'zenith'), ['estimated', 'rapan-surroundings'])
+  assert.equal(position('v9-03', 'nanahoshi').alias.name['en-US'], 'Silent Sevenstar')
+  assert.deepEqual(location('v9-03', 'brook'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v9-04', 'badigadi'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v9-05', 'badigadi'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v9-05', 'nanahoshi'), ['confirmed', 'ranoa-academy'])
+  assert.equal(position('v9-05', 'nanahoshi').alias, undefined)
+  assert.equal(location('v9-04', 'nina-farion'), undefined)
+  assert.deepEqual(location('v9-08', 'soldat'), ['confirmed', 'sharia'])
+  assert.equal(location('v9-09', 'soldat'), undefined)
+  assert.deepEqual(location('v9-09', 'sylphiette'), ['confirmed', 'hail-forest'])
+  assert.equal(position('v9-09', 'sylphiette').alias.name['pt-BR'], 'Fitz')
+  assert.deepEqual(location('v9-10', 'rudeus'), ['confirmed', 'hail-forest'])
+  assert.equal(position('v9-10', 'sylphiette').alias, undefined)
+  assert.deepEqual(location('v9-11', 'sylphiette'), ['confirmed', 'ranoa-academy'])
+  assert.equal(at('v9-sylphiette-0').moment.id, at('v8-02').moment.id)
+  assert.deepEqual(location('v9-extra', 'eris'), ['confirmed', 'holy-land-of-swords'])
+  assert.deepEqual(location('v9-extra', 'nina-farion'), ['confirmed', 'holy-land-of-swords'])
+  assert.equal(location('v9-extra', 'badigadi'), undefined)
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [

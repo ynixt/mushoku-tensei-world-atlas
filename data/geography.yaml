@@ -434,6 +434,19 @@ places:
     kind: "landmark"
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_7/Summary#Chapter_3:_Quagmire_Rudeus"
+  - id: "pipin"
+    name:
+      en-US: "Pipin"
+      pt-BR: "Pipin"
+    description:
+      en-US: "The third-largest city in the Duchy of Basherant and a base for adventurers in the Northern Territories."
+      pt-BR: "A terceira maior cidade do Ducado de Basherant e uma base de aventureiros nos Territórios do Norte."
+    point:
+      - 0.233
+      - 0.105
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent#Duchy_of_Basherant"
 areas:
   - id: roa-surroundings
     name:
@@ -1383,6 +1396,42 @@ areas:
         - 0.166
       - - 0.146
         - 0.162
+  - id: "hail-forest"
+    name:
+      en-US: "Hail Forest"
+      pt-BR: "Floresta do Granizo"
+    polygon:
+      - - 0.154
+        - 0.126
+      - - 0.163
+        - 0.118
+      - - 0.173
+        - 0.114
+      - - 0.181
+        - 0.117
+      - - 0.181
+        - 0.126
+      - - 0.173
+        - 0.131
+      - - 0.161
+        - 0.132
+  - id: "sword-sanctuary-surroundings"
+    name:
+      en-US: "Sword Sanctuary and surroundings"
+      pt-BR: "Santuário da Espada e arredores"
+    polygon:
+      - - 0.034
+        - 0.094
+      - - 0.043
+        - 0.089
+      - - 0.054
+        - 0.091
+      - - 0.06
+        - 0.102
+      - - 0.05
+        - 0.11
+      - - 0.037
+        - 0.106
 characters:
   - id: "laws"
     name:
@@ -1769,6 +1818,46 @@ characters:
       en-US: "Jenius Halfas"
       pt-BR: "Jinas Halfas"
     wiki: "https://mushokutensei.fandom.com/wiki/Jenius_Halfas"
+  - id: "juliette"
+    name:
+      en-US: "Juliette"
+      pt-BR: "Juliette"
+    wiki: "https://mushokutensei.fandom.com/wiki/Juliette"
+  - id: "goliade"
+    name:
+      en-US: "Goliade"
+      pt-BR: "Goliade"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Goliade"
+  - id: "febrito"
+    name:
+      en-US: "Febrito"
+      pt-BR: "Febrito"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_8/Summary#Chapter_6:_An_Unreachable_Power_(Part_2)"
+  - id: "malta"
+    name:
+      en-US: "Malta"
+      pt-BR: "Malta"
+    wiki: "https://mushokutensei.fandom.com/wiki/Malta"
+  - id: "brook"
+    name:
+      en-US: "Brook Adoldia"
+      pt-BR: "Brook Adoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Burg_Adoldia"
+  - id: "nina-farion"
+    name:
+      en-US: "Nina Farion"
+      pt-BR: "Nina Falion"
+    wiki: "https://mushokutensei.fandom.com/wiki/Nina_Farion"
+  - id: "jino-britts"
+    name:
+      en-US: "Gino Britz"
+      pt-BR: "Gino Britz"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jino_Britts"
+  - id: "gal-farion"
+    name:
+      en-US: "Gal Farion"
+      pt-BR: "Gall Falion"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gal_Farion"
 territories:
   - id: "asura-kingdom"
     name:
@@ -2095,6 +2184,9 @@ territories:
         - 0.06765
       - - 0.18533
         - 0.06569
+    places:
+      - rosenburg
+      - pipin
     source:
       url: https://mushokutensei.fandom.com/wiki/Central_Continent
       locator: North · Duchy of Basherant and border with Ranoa
