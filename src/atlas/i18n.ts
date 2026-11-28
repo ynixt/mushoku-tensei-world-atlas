@@ -134,16 +134,27 @@ const storageKey = 'world-atlas.language'
 
 export function getLanguage(): Language {
   try {
-    if (localStorage.getItem(storageKey) === 'pt-BR') return 'pt-BR'
+    const savedLanguage = localStorage.getItem(storageKey)
+    if (savedLanguage === 'en-US' || savedLanguage === 'pt-BR') return savedLanguage
   } catch {
     // The atlas also runs when storage is unavailable.
+  }
+
+  const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language]
+  for (const language of browserLanguages) {
+    const baseLanguage = language.toLowerCase().split('-')[0]
+    if (baseLanguage === 'pt') return 'pt-BR'
+    if (baseLanguage === 'en') return 'en-US'
   }
   return 'en-US'
 }
 
-export function saveLanguage(language: Language) {
+export function updateDocumentLanguage(language: Language) {
   document.documentElement.lang = language
   document.title = `Mushoku Tensei · ${message(language, 'atlas')}`
+}
+
+export function saveLanguage(language: Language) {
   try {
     localStorage.setItem(storageKey, language)
   } catch {

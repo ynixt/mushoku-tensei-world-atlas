@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import atlas from 'virtual:atlas-data'
-import { getLanguage, message, saveLanguage } from './atlas/i18n'
+import { getLanguage, message, saveLanguage, updateDocumentLanguage } from './atlas/i18n'
 import { MapViewport } from './atlas/MapViewport'
 import { groupPositions } from './atlas/positions'
 import { createReadingIndex } from './atlas/reading'
@@ -15,7 +15,12 @@ export function App() {
   const { moment, places, positions } = resolveReading(chapterIndex)
   const t = (key: Parameters<typeof message>[1]) => message(language, key)
 
-  useEffect(() => saveLanguage(language), [language])
+  useEffect(() => updateDocumentLanguage(language), [language])
+
+  function selectLanguage(language: Language) {
+    setLanguage(language)
+    saveLanguage(language)
+  }
 
   return (
     <main className="atlas-shell">
@@ -27,7 +32,7 @@ export function App() {
         <div className="masthead-actions">
           <div className="field language-field">
             <label className="sr-only" htmlFor="atlas-language">{t('language')}</label>
-            <select id="atlas-language" value={language} onChange={event => setLanguage(event.target.value as Language)}>
+            <select id="atlas-language" value={language} onChange={event => selectLanguage(event.target.value as Language)}>
               <option value="en-US">English</option>
               <option value="pt-BR">Português</option>
             </select>
