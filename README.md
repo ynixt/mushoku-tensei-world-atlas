@@ -4,6 +4,8 @@ An unofficial interactive map for readers of *Mushoku Tensei: Jobless Reincarnat
 
 ![Illustrated world map showing continents, settlements, and travel routes](src/assets/world-map.webp)
 
+[Click here to see the interactive map](https://ynixt.github.io/mushoku-tensei-world-atlas/)
+
 ## Explore the atlas
 
 - **Follow the chapter timeline.** Choose a volume and move to your current chapter. The atlas shows the story date when known and uses evidence available through that chapter, including for flashbacks.
