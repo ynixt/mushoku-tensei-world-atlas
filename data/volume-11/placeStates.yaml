@@ -13,7 +13,7 @@
     en-US: "Aisha lives at the house and takes care of the household. Norn moves into the university dormitory."
     pt-BR: "Aisha mora na casa e cuida das tarefas domésticas. Norn se muda para o dormitório da universidade."
   from: "ranoa-norn-moves-in"
-  through: "rapan-caravan-arrival"
+  through: "sharia-return-through-forest"
   revealed: "v11-02"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
@@ -23,7 +23,7 @@
     en-US: "The university examines prospective students and provides shared rooms. Students who start during the school year can be paired with more experienced roommates."
     pt-BR: "A universidade avalia os candidatos e oferece quartos compartilhados. Alunos que começam durante o ano letivo podem dividir quarto com colegas mais experientes."
   from: "ranoa-norn-moves-in"
-  through: "rapan-caravan-arrival"
+  through: "sharia-family-conversation"
   revealed: "v11-02"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
@@ -33,7 +33,7 @@
     en-US: "Sharia has a branch of the Millis Church on a side street. Worshippers can pray at the sanctuary, and novice clergy receive visitors in the afternoon."
     pt-BR: "Sharia tem uma igreja de Millis em uma rua lateral. Os fiéis podem rezar no santuário, e os noviços recebem visitantes à tarde."
   from: "sharia-norn-millis-church"
-  through: "rapan-caravan-arrival"
+  through: "sharia-lucy-birth"
   revealed: "v11-extra"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
@@ -43,7 +43,7 @@
     en-US: "An oasis market where caravans camp around the water. Traders exchange goods, supplies and currency, and some hire guards for the road to Rapan."
     pt-BR: "Um mercado em um oásis onde as caravanas acampam ao redor da água. Mercadores negociam mercadorias, provisões e moedas, e alguns contratam guardas para a estrada até Rapan."
   from: "bazar-galban-agreement"
-  through: "rapan-caravan-arrival"
+  through: "sharia-visit-to-pauls-grave"
   revealed: "v11-13"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"

@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { localize, message } from './i18n'
 import type { PositionGroup } from './positions'
 import type { Language } from './types'
@@ -9,15 +10,38 @@ type Props = {
   onInspect: (target: PositionGroup, opener: HTMLElement) => void
 }
 
+function normalizeSearch(value: string, language: Language) {
+  return value.toLocaleLowerCase(language).normalize('NFD').replace(/\p{M}/gu, '')
+}
+
 export function PositionPanel({ language, groups, selectedId, onInspect }: Props) {
+  // Match the mobile breakpoint in styles.css.
+  const [open, setOpen] = useState(() => !window.matchMedia('(max-width: 640px)').matches)
+  const [search, setSearch] = useState('')
   const t = (key: Parameters<typeof message>[1]) => message(language, key)
+  const query = normalizeSearch(search.trim(), language)
+  const matchingGroups = query ? groups.flatMap(group => {
+    const characters = group.characters.filter(character =>
+      normalizeSearch(localize(language, character.name), language).includes(query),
+    )
+    return characters.length ? [{ group, characters }] : []
+  }) : groups.map(group => ({ group, characters: group.characters }))
+
   return (
-    <details className="positions-panel" open>
+    <details className="positions-panel" open={open} onToggle={event => setOpen(event.currentTarget.open)}>
       <summary>{t('characters')}</summary>
       <div className="positions-content" aria-label={t('positions')}>
-        {groups.length > 0 ? (
+        <input
+          className="character-search"
+          type="search"
+          aria-label={t('searchCharacters')}
+          placeholder={t('searchCharacters')}
+          value={search}
+          onChange={event => setSearch(event.target.value)}
+        />
+        {matchingGroups.length > 0 ? (
           <ul className="position-list">
-            {groups.map(group => <li key={group.id}>
+            {matchingGroups.map(({ group, characters }) => <li key={group.id}>
               <button type="button" aria-expanded={selectedId === group.id}
                 aria-controls={selectedId === group.id ? 'map-card' : undefined}
                 onClick={event => onInspect(group, event.currentTarget)}>
@@ -27,7 +51,7 @@ export function PositionPanel({ language, groups, selectedId, onInspect }: Props
                 <strong>{localize(language, group.label)}</strong>
               </button>
               <ul className="position-characters" aria-label={t('characters')}>
-                {group.characters.map(character => (
+                {characters.map(character => (
                   <li key={character.id}>
                     <button type="button" aria-expanded={selectedId === group.id}
                       aria-controls={selectedId === group.id ? 'map-card' : undefined}
@@ -39,7 +63,7 @@ export function PositionPanel({ language, groups, selectedId, onInspect }: Props
               </ul>
             </li>)}
           </ul>
-        ) : <p className="positions-empty">{t('noPositions')}</p>}
+        ) : <p className="positions-empty" role="status">{t(groups.length ? 'noMatchingCharacters' : 'noPositions')}</p>}
         <ul className="map-legend" aria-label={t('mapKey')}>
           <li><span className="legend-place" />{t('location')}</li>
           <li><span className="legend-confirmed" />{t('confirmed')}</li>

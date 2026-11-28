@@ -242,6 +242,19 @@ places:
       - 0.89216
     kind: city
     wiki: "https://mushokutensei.fandom.com/wiki/Rapan"
+  - id: "teleportation-labyrinth"
+    name:
+      en-US: "Teleportation Labyrinth"
+      pt-BR: "Labirinto de Teletransporte"
+    description:
+      en-US: "An underground complex reached through a cave about a day north of Rapan."
+      pt-BR: "Um complexo subterrâneo com entrada por uma caverna a cerca de um dia ao norte de Rapan."
+    point:
+      - 0.282
+      - 0.878
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Teleportation_Labyrinth"
   - id: bazar
     name:
       en-US: Bazaar
@@ -1979,6 +1992,21 @@ characters:
       en-US: "Greatblade Tont"
       pt-BR: "Grandespada Tont"
     wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Begaritt_Continent"
+  - id: "labyrinth-hydra"
+    name:
+      en-US: "Labyrinth Hydra"
+      pt-BR: "Hidra do Labirinto"
+    wiki: "https://mushokutensei.fandom.com/wiki/Teleportation_Labyrinth"
+  - id: "dillo"
+    name:
+      en-US: "Dillo"
+      pt-BR: "Tu"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jirou"
+  - id: "lucy"
+    name:
+      en-US: "Lucy Greyrat"
+      pt-BR: "Lucy Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Lucy_Greyrat"
 territories:
   - id: "asura-kingdom"
     name:

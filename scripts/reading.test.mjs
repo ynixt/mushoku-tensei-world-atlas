@@ -393,6 +393,37 @@ test('volume 11 separates the household, the caravan and the church flashback', 
   assert.ok(at('v11-extra').moment.order < at('v11-14').moment.order)
 })
 
+test('volume 12 follows the labyrinth expeditions and the return to Sharia', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => at(id).positions.find(item => item.character === character)
+  const location = (id, character) => {
+    const item = position(id, character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.deepEqual(location('v12-01', 'paul'), ['confirmed', 'rapan'])
+  assert.deepEqual(location('v12-01', 'roxy'), ['estimated', 'rapan-surroundings'])
+  assert.deepEqual(location('v12-03', 'lilia'), ['estimated', 'rapan-surroundings'])
+  assert.deepEqual(location('v12-04', 'roxy'), ['confirmed', 'teleportation-labyrinth'])
+  assert.deepEqual(location('v12-05', 'roxy'), ['confirmed', 'rapan'])
+  assert.deepEqual(location('v12-07', 'zenith'), ['estimated', 'rapan-surroundings'])
+  assert.deepEqual(location('v12-08', 'zenith'), ['confirmed', 'teleportation-labyrinth'])
+  assert.deepEqual(location('v12-09', 'paul'), ['confirmed', 'teleportation-labyrinth'])
+  assert.equal(location('v12-10', 'paul'), undefined)
+  assert.equal(location('v12-10', 'labyrinth-hydra'), undefined)
+  assert.deepEqual(location('v12-10', 'zenith'), ['confirmed', 'rapan'])
+  assert.equal(position('v12-12', 'dillo').alias.name['pt-BR'], 'Tatu de carga')
+  assert.deepEqual(location('v12-12', 'zenith'), ['confirmed', 'bazar-southern-desert'])
+  assert.deepEqual(location('v12-14', 'zenith'), ['confirmed', 'sharia-greyrat-house'])
+  assert.equal(position('v12-15', 'dillo').alias, undefined)
+  assert.equal(location('v12-15', 'lucy'), undefined)
+  assert.deepEqual(location('v12-16', 'rudeus'), ['confirmed', 'sharia-surroundings'])
+  assert.deepEqual(location('v12-16', 'lucy'), ['estimated', 'sharia-surroundings'])
+  assert.equal(at('v12-16').moment.date.year, 424)
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [

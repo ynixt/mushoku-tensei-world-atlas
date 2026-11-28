@@ -30,7 +30,7 @@
   target: "area"
   geometry: "millishion-surroundings"
   from: "ranoa-cliff-confidence"
-  through: "rapan-caravan-arrival"
+  through: "sharia-visit-to-pauls-grave"
   revealed: "v9-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
@@ -299,7 +299,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-nanahoshi-partnership"
-  through: "rapan-caravan-arrival"
+  through: "sharia-visit-to-pauls-grave"
   revealed: "v9-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
@@ -597,7 +597,7 @@
   target: "area"
   geometry: "sword-sanctuary-surroundings"
   from: "sword-sanctuary-eris-audience"
-  through: "rapan-caravan-arrival"
+  through: "sharia-visit-to-pauls-grave"
   revealed: "v9-extra"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
@@ -610,7 +610,7 @@
   target: "area"
   geometry: "sword-sanctuary-surroundings"
   from: "sword-sanctuary-eris-audience"
-  through: "rapan-caravan-arrival"
+  through: "sharia-visit-to-pauls-grave"
   revealed: "v9-extra"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
