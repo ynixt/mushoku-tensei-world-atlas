@@ -681,7 +681,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-engagement"
-  through: "sharia-visit-to-pauls-grave"
+  through: "sharia-summoning-celebration"
   revealed: "v10-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
@@ -694,7 +694,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-wedding-reception"
-  through: "sharia-visit-to-pauls-grave"
+  through: "sword-sanctuary-eris-sword-king"
   revealed: "v10-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
@@ -707,7 +707,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-wedding-reception"
-  through: "sharia-visit-to-pauls-grave"
+  through: "sword-sanctuary-eris-sword-king"
   revealed: "v10-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"

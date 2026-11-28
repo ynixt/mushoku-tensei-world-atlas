@@ -1,6 +1,6 @@
 # Mushoku Tensei World Atlas
 
-An unofficial interactive map for readers of *Mushoku Tensei: Jobless Reincarnation*. Choose your chapter to see where characters are and track what the story has revealed about the world so far. The atlas covers **volumes 1–12** of the main light novel in English and Brazilian Portuguese.
+An unofficial interactive map for readers of *Mushoku Tensei: Jobless Reincarnation*. Choose your chapter to see where characters are and track what the story has revealed about the world so far. The atlas covers **volumes 1–14** of the main light novel in English and Brazilian Portuguese.
 
 ### [Click here to see the interactive map](https://ynixt.github.io/mushoku-tensei-world-atlas/)
 
@@ -43,7 +43,7 @@ Each volume has a folder under `data/` with four YAML files.
 
 Shared places, areas, characters, and territories are defined in [`data/geography.yaml`](data/geography.yaml).
 
-The chapter index contains 38 entries from the Seven Seas edition, including side and extra chapters. Map labels summarize the selected scene, and YAML records include source references. [Light novel series](https://sevenseasentertainment.com/series/mushoku-tensei-jobless-reincarnation-light-novel/) · [Reference timeline](https://mushokutensei.fandom.com/wiki/Timeline)
+The chapter index follows the Seven Seas edition, including side and extra chapters. Map labels summarize the selected scene, and YAML records include source references. [Light novel series](https://sevenseasentertainment.com/series/mushoku-tensei-jobless-reincarnation-light-novel/) · [Reference timeline](https://mushokutensei.fandom.com/wiki/Timeline)
 
 The base map is an original illustration for this project. Coordinates, routes, and borders are approximate. The political layer uses the K486 map as a visual reference and follows the sources for the period represented. The raster map can be regenerated with Python and Pillow using the [map drawing script](scripts/draw-world-map.py). [World map](https://mushokutensei.fandom.com/wiki/World_Map) · [Central Continent](https://mushokutensei.fandom.com/wiki/Central_Continent) · [Millis Continent](https://mushokutensei.fandom.com/wiki/Millis_Continent)
 

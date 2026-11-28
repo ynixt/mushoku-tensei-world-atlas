@@ -109,6 +109,19 @@ places:
     kind: "landmark"
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/Greyrat_House"
+  - id: "sharia-millis-church"
+    name:
+      en-US: "Millis Church in Sharia"
+      pt-BR: "Igreja de Millis em Sharia"
+    description:
+      en-US: "A branch of the Millis Church in Sharia."
+      pt-BR: "Uma igreja de Millis em Sharia."
+    point:
+      - 0.170
+      - 0.146
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_7:_The_Wedding_Ceremony"
   - id: holy-land-of-swords
     name:
       en-US: Holy Land of Swords
@@ -473,6 +486,45 @@ places:
     kind: "city"
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent#Duchy_of_Basherant"
+  - id: "fort-scott"
+    name:
+      en-US: "Scott Fortress Ruins"
+      pt-BR: "Ruínas da Fortaleza Scott"
+    description:
+      en-US: "The remains of a fortress built during the Laplace War, half a day’s walk north of Sharia."
+      pt-BR: "As ruínas de uma fortaleza construída durante a Guerra de Laplace, a meio dia de caminhada ao norte de Sharia."
+    point:
+      - 0.16333
+      - 0.108
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_14/Summary#Chapter_1:_Floating_Fortress"
+  - id: "chaos-breaker"
+    name:
+      en-US: "Chaos Breaker (schematic)"
+      pt-BR: "Destruidora do Caos (esquemática)"
+    description:
+      en-US: "Perugius’s mobile fortress. Its marker is schematic and placed near the documented departure point at Scott Fortress."
+      pt-BR: "A fortaleza móvel de Perugius. Seu marcador é esquemático e fica próximo ao ponto de partida documentado na Fortaleza Scott."
+    point:
+      - 0.194
+      - 0.095
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Chaos_Breaker"
+  - id: "old-kishirika-castle"
+    name:
+      en-US: "Old Kishirika Castle"
+      pt-BR: "Antigo Castelo Kishirika"
+    description:
+      en-US: "The former stronghold of Kishirika in the center of Rikarisu’s crater."
+      pt-BR: "A antiga fortaleza de Kishirika no centro da cratera de Rikarisu."
+    point:
+      - 0.9185
+      - 0.161
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Rikarisu_City"
 areas:
   - id: roa-surroundings
     name:
@@ -1521,6 +1573,31 @@ areas:
         - 0.93
       - - 0.289
         - 0.931
+  - id: "neris-region"
+    name:
+      en-US: "Duchy of Neris"
+      pt-BR: "Ducado de Neris"
+    polygon:
+      - - 0.10467
+        - 0.10196
+      - - 0.13267
+        - 0.09118
+      - - 0.148
+        - 0.08725
+      - - 0.164
+        - 0.09412
+      - - 0.17333
+        - 0.11275
+      - - 0.16333
+        - 0.12941
+      - - 0.14533
+        - 0.12941
+      - - 0.12733
+        - 0.1451
+      - - 0.11667
+        - 0.15686
+      - - 0.102
+        - 0.14314
 characters:
   - id: "laws"
     name:
@@ -2007,6 +2084,106 @@ characters:
       en-US: "Lucy Greyrat"
       pt-BR: "Lucy Greyrat"
     wiki: "https://mushokutensei.fandom.com/wiki/Lucy_Greyrat"
+  - id: "samson"
+    name:
+      en-US: "Professor Samson"
+      pt-BR: "Professor Samson"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_2:_Year_Three"
+  - id: "ren-neris"
+    name:
+      en-US: "Ren"
+      pt-BR: "Ren"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_2:_Year_Three"
+  - id: "beat"
+    name:
+      en-US: "Beat"
+      pt-BR: "Bet"
+    wiki: "https://mushokutensei.fandom.com/wiki/Beat"
+  - id: "matsukaze"
+    name:
+      en-US: "Matsukaze"
+      pt-BR: "Matsukaze"
+    wiki: "https://mushokutensei.fandom.com/wiki/Matsukaze"
+  - id: "ranoa-princess"
+    name:
+      en-US: "Princess of Ranoa"
+      pt-BR: "Princesa de Ranoa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sara/Chronology#Volume_13"
+  - id: "grace-ranoa"
+    name:
+      en-US: "Grace"
+      pt-BR: "Grace"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "alisa-amazons"
+    name:
+      en-US: "Alisa"
+      pt-BR: "Alisa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "tina-amazons"
+    name:
+      en-US: "Tina"
+      pt-BR: "Tina"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "melanie-amazons"
+    name:
+      en-US: "Melanie"
+      pt-BR: "Melanie"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "reida-lia"
+    name:
+      en-US: "Reida Lia"
+      pt-BR: "Reida Lia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Reida_Reia"
+  - id: "isolde-cluel"
+    name:
+      en-US: "Isolde Cluel"
+      pt-BR: "Isolde Cluel"
+    wiki: "https://mushokutensei.fandom.com/wiki/Isolte_Cruel"
+  - id: "perugius"
+    name:
+      en-US: "Perugius Dola"
+      pt-BR: "Perugius Dola"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola"
+  - id: "sylvaril"
+    name:
+      en-US: "Sylvaril"
+      pt-BR: "Sylvaril"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sylvaril"
+  - id: "yuruzu"
+    name:
+      en-US: "Yuruzu"
+      pt-BR: "Yuruzu"
+    wiki: "https://mushokutensei.fandom.com/wiki/Yuruzu"
+  - id: "karowante"
+    name:
+      en-US: "Karowante"
+      pt-BR: "Karowante"
+    wiki: "https://mushokutensei.fandom.com/wiki/Karowante"
+  - id: "sukeakoto"
+    name:
+      en-US: "Sukeakoto"
+      pt-BR: "Casacossustador"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sukeakoto"
+  - id: "atofe"
+    name:
+      en-US: "Atoferatofe Rybak"
+      pt-BR: "Atoferatofe Rybak"
+    wiki: "https://mushokutensei.fandom.com/wiki/Atoferatofe_Rybak"
+  - id: "moore"
+    name:
+      en-US: "Moore"
+      pt-BR: "Moore"
+    wiki: "https://mushokutensei.fandom.com/wiki/Moore"
+  - id: "rudeus-future"
+    name:
+      en-US: "Rudeus (from the future)"
+      pt-BR: "Rudeus (do futuro)"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rudeus_Greyrat"
+  - id: "timothy-britz"
+    name:
+      en-US: "Timothy Britz"
+      pt-BR: "Timothy Britz"
+    wiki: "https://mushokutensei.fandom.com/wiki/Timothy_Britts"
 territories:
   - id: "asura-kingdom"
     name:
@@ -2262,6 +2439,7 @@ territories:
       - sharia
       - ranoa-academy
       - sharia-greyrat-house
+      - sharia-millis-church
     source:
       url: https://mushokutensei.fandom.com/wiki/Central_Continent
       locator: North · Kingdom of Ranoa and Sharia

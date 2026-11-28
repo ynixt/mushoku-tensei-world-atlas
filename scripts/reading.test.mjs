@@ -424,6 +424,67 @@ test('volume 12 follows the labyrinth expeditions and the return to Sharia', () 
   assert.equal(at('v12-16').moment.date.year, 424)
 })
 
+test('volume 13 follows school and household routines through the graduation and Sword Sanctuary visit', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const location = (id, character) => {
+    const position = at(id).positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.ok(at('v13-01').moment.order < at('v12-16').moment.order)
+  assert.deepEqual(location('v13-01', 'roxy'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v13-02', 'samson'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v13-02', 'ren-neris'), ['confirmed', 'neris-region'])
+  assert.equal(location('v13-03', 'beat'), undefined)
+  assert.deepEqual(location('v13-04', 'beat'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v13-05', 'suzanne'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v13-06', 'roxy'), ['confirmed', 'sharia-surroundings'])
+  assert.deepEqual(location('v13-07', 'elinalise'), ['confirmed', 'sharia-millis-church'])
+  assert.deepEqual(location('v13-10', 'sara'), ['confirmed', 'sharia'])
+  assert.equal(location('v13-11', 'sara'), undefined)
+  assert.deepEqual(location('v13-11', 'linia'), ['confirmed', 'ranoa-academy'])
+  assert.equal(location('v13-12', 'linia'), undefined)
+  assert.equal(location('v13-12', 'pursena'), undefined)
+  assert.deepEqual(location('v13-12', 'nanahoshi'), ['confirmed', 'sharia'])
+  assert.deepEqual(location('v13-extra', 'isolde-cluel'), ['confirmed', 'holy-land-of-swords'])
+  assert.deepEqual(location('v13-extra', 'eris'), ['confirmed', 'holy-land-of-swords'])
+})
+
+test('volume 14 follows the fortress visit and the expedition without revealing the study visitor early', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => at(id).positions.find(item => item.character === character)
+  const location = (id, character) => {
+    const item = position(id, character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.equal(location('v13-extra', 'perugius'), undefined)
+  assert.deepEqual(location('v14-01', 'roxy'), ['confirmed', 'fort-scott'])
+  assert.deepEqual(location('v14-02', 'roxy'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v14-02', 'perugius'), ['confirmed', 'chaos-breaker'])
+  assert.deepEqual(location('v14-04', 'yuruzu'), ['confirmed', 'chaos-breaker'])
+  assert.deepEqual(location('v14-05', 'rudeus'), ['confirmed', 'rikarisu-surroundings'])
+  assert.deepEqual(location('v14-05', 'nanahoshi'), ['confirmed', 'chaos-breaker'])
+  assert.equal(location('v14-05', 'nokopara'), undefined)
+  assert.deepEqual(location('v14-06', 'nokopara'), ['confirmed', 'rikarisu'])
+  assert.equal(position('v14-06', 'moore').alias.name['pt-BR'], 'Capitão de armadura negra')
+  assert.deepEqual(location('v14-07', 'moore'), ['confirmed', 'old-kishirika-castle'])
+  assert.deepEqual(location('v14-08', 'perugius'), ['confirmed', 'rikarisu-surroundings'])
+  assert.deepEqual(location('v14-09', 'rudeus'), ['confirmed', 'chaos-breaker'])
+  assert.equal(location('v14-09', 'atofe'), undefined)
+  assert.equal(location('v14-09', 'rudeus-future'), undefined)
+  assert.equal(position('v14-10', 'rudeus-future').alias.name['pt-BR'], 'Velho')
+  assert.deepEqual(location('v14-11', 'rudeus-future'), ['confirmed', 'sharia-greyrat-house'])
+  assert.equal(position('v14-11', 'rudeus-future').alias, undefined)
+  assert.equal(location('v14-extra', 'rudeus-future'), undefined)
+  assert.deepEqual(location('v14-extra', 'eris'), ['confirmed', 'holy-land-of-swords'])
+  assert.deepEqual(location('v14-extra', 'ghislaine'), ['estimated', 'sword-sanctuary-surroundings'])
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [
