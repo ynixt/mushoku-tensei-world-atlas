@@ -93,6 +93,8 @@ test('the reading index starts every volume at chapter one and preserves the rem
     [...volume2, 'epilogue', 'extra'],
     [...numbered(14), 'extra'],
     ['01', '02', '03', 'side', ...numbered(10).slice(3), 'extra'],
+    [...numbered(6), 'eris-interlude', '07', 'roxy-interlude', 'extra-1', 'extra-2'],
+    [...numbered(13), 'interlude', 'extra'],
   ].flatMap((volume, index) => volume.map(id => `v${index + 1}-${id}`))
   assert.deepEqual(loadAtlas().chapters.map(chapter => chapter.id), expected)
 })

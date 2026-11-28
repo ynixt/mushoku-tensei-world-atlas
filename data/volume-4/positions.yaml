@@ -56,6 +56,20 @@
   certainty: "confirmed"
   target: "place"
   geometry: "ars"
+  from: "calamity-landings"
+  revealed: "v4-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB extra chapter · Fitz remembers appearing above Ariel’s palace during the displacement"
+  alias:
+    name:
+      en-US: "Fitz"
+      pt-BR: "Fitz"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_4/Summary#Extra_Chapter:_Guardian_Fitz"
+- character: "sylphiette"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "ars"
   from: "ars-guardian-fitz"
   revealed: "v4-extra"
   source:
@@ -246,6 +260,45 @@
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
     locator: "Vol. 4, EPUB ch. 4 · Rudeus and Eris are aboard a passenger ship on its way to Zant Port"
+- character: "roxy"
+  certainty: "estimated"
+  target: "area"
+  geometry: "demon-continent"
+  from: "wind-zant-voyage"
+  through: "migurd-homecoming"
+  revealed: "v4-side"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 3.5 · Roxy and her companions plan to leave Wind Port after three days to search the Demon Continent"
+  reason:
+    en-US: "Roxy’s party plans to search for survivors across the Demon Continent after a brief stay in Wind Port. Its progress along the route is unknown."
+    pt-BR: "O grupo de Roxy planeja procurar sobreviventes no Continente Demoníaco depois de uma breve passagem por Porto Vento. O avanço ao longo da rota é desconhecido."
+- character: "elinalise"
+  certainty: "estimated"
+  target: "area"
+  geometry: "demon-continent"
+  from: "wind-zant-voyage"
+  through: "migurd-homecoming"
+  revealed: "v4-side"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 3.5 · Roxy and her companions plan to leave Wind Port after three days to search the Demon Continent"
+  reason:
+    en-US: "Roxy’s party plans to search for survivors across the Demon Continent after a brief stay in Wind Port. Its progress along the route is unknown."
+    pt-BR: "O grupo de Roxy planeja procurar sobreviventes no Continente Demoníaco depois de uma breve passagem por Porto Vento. O avanço ao longo da rota é desconhecido."
+- character: "talhand"
+  certainty: "estimated"
+  target: "area"
+  geometry: "demon-continent"
+  from: "wind-zant-voyage"
+  through: "migurd-homecoming"
+  revealed: "v4-side"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 3.5 · Roxy and her companions plan to leave Wind Port after three days to search the Demon Continent"
+  reason:
+    en-US: "Roxy’s party plans to search for survivors across the Demon Continent after a brief stay in Wind Port. Its progress along the route is unknown."
+    pt-BR: "O grupo de Roxy planeja procurar sobreviventes no Continente Demoníaco depois de uma breve passagem por Porto Vento. O avanço ao longo da rota é desconhecido."
 - character: "ruijerd"
   certainty: "estimated"
   target: "area"
@@ -396,7 +449,7 @@
   target: "area"
   geometry: "dedoldia-surroundings"
   from: "dedoldia-captivity"
-  through: "holy-sword-highway-journey"
+  through: "east-port-dragon-meat"
   revealed: "v4-07"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
@@ -409,7 +462,7 @@
   target: "area"
   geometry: "dedoldia-surroundings"
   from: "dedoldia-captivity"
-  through: "holy-sword-highway-journey"
+  through: "east-port-dragon-meat"
   revealed: "v4-07"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
@@ -614,6 +667,7 @@
   target: "area"
   geometry: "dedoldia-surroundings"
   from: "holy-sword-highway-journey"
+  through: "east-port-dragon-meat"
   revealed: "v4-10"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
@@ -626,6 +680,7 @@
   target: "area"
   geometry: "dedoldia-surroundings"
   from: "holy-sword-highway-journey"
+  through: "east-port-dragon-meat"
   revealed: "v4-10"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
@@ -638,6 +693,7 @@
   target: "area"
   geometry: "dedoldia-surroundings"
   from: "holy-sword-highway-journey"
+  through: "east-port-dragon-meat"
   revealed: "v4-10"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"

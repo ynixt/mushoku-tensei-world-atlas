@@ -969,6 +969,265 @@ areas:
         - 0.653
       - - 0.891
         - 0.646
+  - id: "southern-asura"
+    name:
+      en-US: "Southern Asura"
+      pt-BR: "Sul de Asura"
+    polygon:
+      - - 0.115
+        - 0.355
+      - - 0.154
+        - 0.343
+      - - 0.182
+        - 0.356
+      - - 0.201
+        - 0.398
+      - - 0.221
+        - 0.445
+      - - 0.241
+        - 0.492
+      - - 0.247
+        - 0.526
+      - - 0.229
+        - 0.563
+      - - 0.206
+        - 0.565
+      - - 0.181
+        - 0.536
+      - - 0.164
+        - 0.487
+      - - 0.149
+        - 0.442
+      - - 0.131
+        - 0.402
+  - id: "millishion-surroundings"
+    name:
+      en-US: "Millishion and surroundings"
+      pt-BR: "Millishion e arredores"
+    polygon:
+      - - 0.803
+        - 0.792
+      - - 0.825
+        - 0.789
+      - - 0.845
+        - 0.799
+      - - 0.849
+        - 0.816
+      - - 0.838
+        - 0.836
+      - - 0.816
+        - 0.841
+      - - 0.799
+        - 0.823
+  - id: "ars-surroundings"
+    name:
+      en-US: "Ars and surroundings"
+      pt-BR: "Ars e arredores"
+    polygon:
+      - - 0.097
+        - 0.331
+      - - 0.116
+        - 0.323
+      - - 0.13
+        - 0.328
+      - - 0.133
+        - 0.345
+      - - 0.117
+        - 0.356
+      - - 0.1
+        - 0.351
+  - id: "strife-zone-region"
+    name:
+      en-US: "Strife Zone"
+      pt-BR: "Zona de Conflito"
+    polygon:
+      - - 0.24733
+        - 0.32255
+      - - 0.29733
+        - 0.31863
+      - - 0.344
+        - 0.34412
+      - - 0.41067
+        - 0.37255
+      - - 0.41933
+        - 0.40686
+      - - 0.41667
+        - 0.4549
+      - - 0.4
+        - 0.43627
+      - - 0.368
+        - 0.43235
+      - - 0.34867
+        - 0.44608
+      - - 0.334
+        - 0.47451
+      - - 0.33267
+        - 0.49902
+      - - 0.334
+        - 0.52451
+      - - 0.30933
+        - 0.54902
+      - - 0.27333
+        - 0.53922
+      - - 0.25667
+        - 0.49314
+      - - 0.24533
+        - 0.45
+      - - 0.24
+        - 0.39118
+  - id: "sanakia-region"
+    name:
+      en-US: "Sanakia Kingdom"
+      pt-BR: "Reino de Sanakia"
+    polygon:
+      - - 0.36267
+        - 0.61667
+      - - 0.38733
+        - 0.62745
+      - - 0.42733
+        - 0.61275
+      - - 0.436
+        - 0.64216
+      - - 0.434
+        - 0.69804
+      - - 0.426
+        - 0.70784
+      - - 0.40533
+        - 0.71275
+      - - 0.37533
+        - 0.71176
+      - - 0.36267
+        - 0.67843
+      - - 0.35533
+        - 0.6451
+  - id: "king-dragon-realm-region"
+    name:
+      en-US: "King Dragon Realm"
+      pt-BR: "Reino do Rei Dragão"
+    polygon:
+      - - 0.23867
+        - 0.62255
+      - - 0.26733
+        - 0.63529
+      - - 0.29267
+        - 0.65588
+      - - 0.31133
+        - 0.67549
+      - - 0.32867
+        - 0.70098
+      - - 0.35133
+        - 0.71275
+      - - 0.37533
+        - 0.71176
+      - - 0.40533
+        - 0.71275
+      - - 0.426
+        - 0.70784
+      - - 0.45867
+        - 0.73039
+      - - 0.49
+        - 0.78039
+      - - 0.57933
+        - 0.8549
+      - - 0.58667
+        - 0.9
+      - - 0.49133
+        - 0.90588
+      - - 0.37733
+        - 0.84902
+      - - 0.26133
+        - 0.78431
+  - id: "lower-jaw-road"
+    name:
+      en-US: "Road to the Red Dragon’s Lower Jaw"
+      pt-BR: "Estrada para a Mandíbula Inferior do Dragão Vermelho"
+    polygon:
+      - - 0.226
+        - 0.556
+      - - 0.247
+        - 0.55
+      - - 0.273
+        - 0.555
+      - - 0.3
+        - 0.567
+      - - 0.316
+        - 0.584
+      - - 0.311
+        - 0.6
+      - - 0.286
+        - 0.591
+      - - 0.261
+        - 0.577
+      - - 0.242
+        - 0.575
+      - - 0.227
+        - 0.572
+  - id: "northern-central-continent"
+    name:
+      en-US: "Northern Central Continent"
+      pt-BR: "Norte do Continente Central"
+    polygon:
+      - - 0.04
+        - 0.108
+      - - 0.067
+        - 0.073
+      - - 0.126
+        - 0.103
+      - - 0.194
+        - 0.094
+      - - 0.245
+        - 0.069
+      - - 0.311
+        - 0.081
+      - - 0.377
+        - 0.071
+      - - 0.385
+        - 0.116
+      - - 0.417
+        - 0.154
+      - - 0.46
+        - 0.167
+      - - 0.509
+        - 0.133
+      - - 0.497
+        - 0.187
+      - - 0.455
+        - 0.253
+      - - 0.41
+        - 0.284
+      - - 0.343
+        - 0.296
+      - - 0.276
+        - 0.324
+      - - 0.22
+        - 0.258
+      - - 0.154
+        - 0.22
+      - - 0.094
+        - 0.178
+      - - 0.042
+        - 0.177
+  - id: "rapan-surroundings"
+    name:
+      en-US: "Rapan and nearby labyrinths"
+      pt-BR: "Rapan e labirintos próximos"
+    polygon:
+      - - 0.256
+        - 0.867
+      - - 0.279
+        - 0.857
+      - - 0.302
+        - 0.864
+      - - 0.316
+        - 0.884
+      - - 0.306
+        - 0.906
+      - - 0.285
+        - 0.918
+      - - 0.26
+        - 0.908
+      - - 0.249
+        - 0.889
 characters:
   - id: "laws"
     name:
@@ -1205,6 +1464,91 @@ characters:
       en-US: "Nights Eye Crow"
       pt-BR: "Corvo do Olho Noturno"
     wiki: "https://mushokutensei.fandom.com/wiki/Guardian_Fitz"
+  - id: "vierra"
+    name:
+      en-US: "Vierra"
+      pt-BR: "Vierra"
+    wiki: "https://mushokutensei.fandom.com/wiki/Vierra"
+  - id: "shierra"
+    name:
+      en-US: "Shierra"
+      pt-BR: "Shierra"
+    wiki: "https://mushokutensei.fandom.com/wiki/Shierra"
+  - id: "cliff"
+    name:
+      en-US: "Cliff Grimoire"
+      pt-BR: "Cliff Grimor"
+    wiki: "https://mushokutensei.fandom.com/wiki/Cliff_Grimoire"
+  - id: "harry"
+    name:
+      en-US: "Harry Grimoire"
+      pt-BR: "Harry Grimor"
+    wiki: "https://mushokutensei.fandom.com/wiki/Harry_Grimoire"
+  - id: "therese"
+    name:
+      en-US: "Therese Latreia"
+      pt-BR: "Therese Latria"
+    wiki: "https://mushokutensei.fandom.com/wiki/Therese_Latreia"
+  - id: "blessed-child"
+    name:
+      en-US: "The Blessed Child"
+      pt-BR: "Criança Abençoada"
+    wiki: "https://mushokutensei.fandom.com/wiki/Miko_of_Memory"
+  - id: "galgard"
+    name:
+      en-US: "Galgard Nash Vennik"
+      pt-BR: "Galgard Nash Vennik"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Galgard_Nash_Vennik"
+  - id: "bakshiel"
+    name:
+      en-US: "Bakshiel von Wieser"
+      pt-BR: "Bakshiel von Wieser"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Bakshiel_von_Wieser"
+  - id: "rokari"
+    name:
+      en-US: "Rokari Migurdia"
+      pt-BR: "Rokari Migurdia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rokari_Migurdia"
+  - id: "randolph"
+    name:
+      en-US: "Randolph Marianne"
+      pt-BR: "Randolph Marianne"
+    wiki: "https://mushokutensei.fandom.com/wiki/Randolph_Marianne"
+  - id: "shagall"
+    name:
+      en-US: "Shagall Gargantis"
+      pt-BR: "Shagall Gargantis"
+    wiki: "https://mushokutensei.fandom.com/wiki/Randolph_Marianne/Story"
+  - id: "gatlin"
+    name:
+      en-US: "Gatlin"
+      pt-BR: "Gatlin"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_5/Summary#Extra_Chapter_II:_The_Death_of_Ariel"
+  - id: "ginger"
+    name:
+      en-US: "Ginger York"
+      pt-BR: "Ginger York"
+    wiki: "https://mushokutensei.fandom.com/wiki/Ginger"
+  - id: "zanoba"
+    name:
+      en-US: "Zanoba Shirone"
+      pt-BR: "Zanoba Shirone"
+    wiki: "https://mushokutensei.fandom.com/wiki/Zanoba_Shirone"
+  - id: "shirone-king"
+    name:
+      en-US: "King of Shirone"
+      pt-BR: "Rei de Shirone"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_6/Summary#Chapter_6:_A_Speedy_Resolution"
+  - id: "nanahoshi"
+    name:
+      en-US: "Nanahoshi"
+      pt-BR: "Nanahoshi"
+    wiki: "https://mushokutensei.fandom.com/wiki/Nanahoshi_Shizuka"
+  - id: "badigadi"
+    name:
+      en-US: "Badigadi"
+      pt-BR: "Badigadi"
+    wiki: "https://mushokutensei.fandom.com/wiki/Badigadi"
 territories:
   - id: "asura-kingdom"
     name:

@@ -11,7 +11,10 @@ from zipfile import ZipFile
 
 
 CHAPTER = re.compile(r'^(?:chapter|capítulo|capitulo)\s+(\d+(?:\.\d+)?)\b', re.I)
-SPECIAL = re.compile(r'^(prologue|prólogo|epilogue|epílogo|side story|história paralela|extra chapter|capítulo extra)\b', re.I)
+SPECIAL = re.compile(
+    r'^(prologue|prólogo|epilogue|epílogo|side story|história paralela|interlude|interlúdio|interludio|extra chapter|capítulo extra)\b',
+    re.I,
+)
 DEFAULT_NAMES = 'Rudeus|Rudy,Paul,Zenith,Lilia|Lylia,Roxy,Sylphiette|Sylphie|Sylphy|Sylph|Silphie|Fitz|Fitts,Eris,Ghislaine|Ghyslaine|Ghislaine|Girenu,Ruijerd|Ruijerd|Rujierd,Norn,Aisha,Orsted|Orstead|Dragon God,Hitogami|Man-God|Man God|Human God,Nanahoshi|Shizuka|Silent Sevenstar,Zanoba,Cliff,Elinalise|Elinalize|Erinarize,Geese|Gisu,Talhand|Tallhand,Ariel,Luke,Linia|Rinia|Linnea,Pursena|Pursenia,Juliette|Juliet|Julie,Badigadi|Badigardi|Badi,Kishirika|Kishirica,Atoferatofe|Atofe,Perugius,Laplace,Pax,Randolph,Soldat|Zoldat,Sara|Sarah,Suzanne,Timothy,Mimir,Patris,Gal Farion|Gall Farion|Gall Falion|Gal Falion,Nina,Gino|Jino,Isolte|Isolde,Reida|Reida Reia,Auber|Ober,Sandor|Sándor|Alex|Kalman II,Doga|Dohga,Moore|Moure,Almanfi|Arumanfi,Sylvaril|Silvaril,Philip|Phillip,Hilda,Sauros,Therese|Theresa,Claire|Clair,Carlisle|Carlyle,Gustav,Gyes,Minitona,Tersena,Ginger,Jinas|Jenius|Jenas|Genus,Darius,Pilemon|Philemon,Grabell|Grabel,Lucy,Lara,Ars,Sieghart|Sieg|Siegheart,Lily|Lili,Christina|Christina Greyrat,Alek|Alexander|Kalman III'
 
 
@@ -34,7 +37,7 @@ def chapter_key(title):
         return numbered[1]
     special = SPECIAL.match(title)
     if special:
-        return special[0].casefold()
+        return ' '.join(title.casefold().split())
     return None
 
 

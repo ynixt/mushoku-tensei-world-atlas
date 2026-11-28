@@ -160,6 +160,80 @@ test('volume 4 follows the crossing, rescue and departure while hometown estimat
   assert.match(palace.characters.find(character => character.id === 'sylphiette').wiki, /Guardian_Fitz$/)
 })
 
+test('volume 5 gates Paul’s flashback and keeps both interludes in their story context', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => {
+    const item = at(id).positions.find(position => position.character === character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.equal(at('v5-02').moment.id, at('v3-01').moment.id)
+  assert.equal(position('v3-01', 'paul'), undefined)
+  assert.deepEqual(position('v5-02', 'paul'), ['confirmed', 'southern-asura'])
+  assert.deepEqual(position('v5-02', 'norn'), ['confirmed', 'southern-asura'])
+  assert.deepEqual(position('v5-02', 'sylphiette'), ['confirmed', 'ars'])
+  assert.deepEqual(position('v5-01', 'norn'), ['estimated', 'millis-continent'])
+  assert.deepEqual(position('v5-03', 'norn'), ['confirmed', 'millishion'])
+  assert.equal(position('v5-03', 'cliff'), undefined)
+  assert.ok(at('v5-eris-interlude').moment.order < at('v5-04').moment.order)
+  assert.deepEqual(position('v5-eris-interlude', 'cliff'), ['confirmed', 'millishion-surroundings'])
+  assert.deepEqual(position('v5-eris-interlude', 'therese'), ['confirmed', 'millishion-surroundings'])
+  assert.deepEqual(position('v5-06', 'geese'), ['confirmed', 'millishion'])
+  assert.equal(position('v5-07', 'geese'), undefined)
+  assert.deepEqual(position('v5-07', 'therese'), ['confirmed', 'west-port'])
+  assert.deepEqual(position('v5-07', 'rowin'), ['estimated', 'migurd-surroundings'])
+  assert.deepEqual(position('v5-roxy-interlude', 'rowin'), ['confirmed', 'migurd'])
+  assert.deepEqual(position('v5-roxy-interlude', 'talhand'), ['confirmed', 'migurd-surroundings'])
+  assert.deepEqual(position('v5-extra-1', 'rudeus'), ['confirmed', 'east-port'])
+  assert.deepEqual(position('v5-extra-1', 'randolph'), ['confirmed', 'east-port'])
+  assert.equal(position('v5-extra-1', 'ariel'), undefined)
+  assert.deepEqual(position('v5-extra-2', 'ariel'), ['confirmed', 'red-dragon-upper-jaw'])
+  assert.equal(
+    at('v5-extra-2').positions.find(position => position.character === 'sylphiette').alias.name['pt-BR'],
+    'Fitz',
+  )
+})
+
+test('volume 6 tracks the Shirone rescue, the departures in Fittoa, and the later reports', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => {
+    const item = at(id).positions.find(position => position.character === character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.deepEqual(position('v6-01', 'rudeus'), ['confirmed', 'east-port'])
+  assert.deepEqual(position('v6-01', 'aisha'), ['estimated', 'shirone-region'])
+  assert.deepEqual(position('v6-02', 'rudeus'), ['confirmed', 'wyvern'])
+  assert.deepEqual(position('v6-03', 'aisha'), ['confirmed', 'ratakia'])
+  assert.deepEqual(position('v6-04', 'lilia'), ['confirmed', 'ratakia'])
+  assert.deepEqual(position('v6-05', 'zanoba'), ['confirmed', 'ratakia'])
+  assert.deepEqual(position('v6-06', 'pax'), ['confirmed', 'ratakia'])
+  assert.deepEqual(position('v6-08', 'pax'), ['estimated', 'king-dragon-realm-region'])
+  assert.equal(position('v6-08', 'zanoba'), undefined)
+  assert.deepEqual(position('v6-09', 'nanahoshi'), ['confirmed', 'red-dragon-lower-jaw'])
+  assert.equal(position('v6-10', 'orsted'), undefined)
+  assert.deepEqual(position('v6-11', 'ruijerd'), ['confirmed', 'fittoa'])
+  assert.equal(position('v6-12', 'ruijerd'), undefined)
+  assert.deepEqual(position('v6-12', 'ghislaine'), ['confirmed', 'roa'])
+  assert.equal(position('v6-13', 'eris'), undefined)
+  assert.equal(position('v6-13', 'ghislaine'), undefined)
+  assert.match(at('v6-12').places.find(place => place.id === 'roa').description['pt-BR'], /campo de refugiados/)
+
+  assert.deepEqual(position('v6-13', 'paul'), ['estimated', 'millishion-surroundings'])
+  assert.equal(position('v6-13', 'zenith'), undefined)
+  assert.deepEqual(position('v6-interlude', 'aisha'), ['confirmed', 'millishion'])
+  assert.deepEqual(position('v6-interlude', 'zenith'), ['estimated', 'rapan-surroundings'])
+  assert.deepEqual(position('v6-interlude', 'roxy'), ['confirmed', 'kurasuma'])
+  assert.ok(at('v6-07').moment.order < at('v6-extra').moment.order)
+  assert.ok(at('v6-extra').moment.order < at('v6-08').moment.order)
+  assert.deepEqual(position('v6-extra', 'aisha'), ['confirmed', 'sanakia-region'])
+  assert.deepEqual(position('v6-extra', 'ginger'), ['confirmed', 'sanakia-region'])
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [
