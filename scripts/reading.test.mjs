@@ -234,6 +234,40 @@ test('volume 6 tracks the Shirone rescue, the departures in Fittoa, and the late
   assert.deepEqual(position('v6-extra', 'ginger'), ['confirmed', 'sanakia-region'])
 })
 
+test('volume 7 tracks Counter Arrow, the search for Rudeus, and the university council', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => {
+    const item = at(id).positions.find(position => position.character === character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.deepEqual(position('v7-01', 'bruno'), ['estimated', 'rosenburg-surroundings'])
+  assert.deepEqual(position('v7-01', 'sara'), ['confirmed', 'rosenburg'])
+  assert.deepEqual(position('v7-02', 'mimir'), ['confirmed', 'lake-cucuru'])
+  assert.deepEqual(position('v7-03', 'soldat'), ['confirmed', 'galgau-ruins'])
+  assert.deepEqual(position('v7-04', 'sara'), ['confirmed', 'trier-forest'])
+  assert.equal(position('v7-04', 'mimir'), undefined)
+  assert.deepEqual(position('v7-04', 'suzanne'), ['estimated', 'rosenburg-surroundings'])
+  assert.deepEqual(position('v7-04', 'norn'), ['estimated', 'millishion-surroundings'])
+  assert.match(at('v7-04').places.find(place => place.id === 'rosenburg').description['en-US'], /winter snow/)
+  assert.deepEqual(position('v7-05', 'sara'), ['confirmed', 'rosenburg'])
+  assert.deepEqual(position('v7-06', 'suzanne'), ['confirmed', 'rosenburg'])
+  assert.deepEqual(position('v7-06', 'patris'), ['estimated', 'rosenburg-surroundings'])
+  assert.equal(position('v7-epilogue', 'sara'), undefined)
+  assert.deepEqual(position('v7-epilogue', 'rudeus'), ['estimated', 'basherant-region'])
+  assert.deepEqual(position('v7-epilogue', 'elinalise'), ['confirmed', 'eastern-northern-territories'])
+  assert.deepEqual(position('v7-epilogue', 'zenith'), ['estimated', 'rapan-surroundings'])
+
+  const council = groupPositions(atlas, at('v7-extra').positions)
+    .find(group => group.id === 'position-confirmed-place-ranoa-academy')
+  assert.equal(position('v7-epilogue', 'ariel'), undefined)
+  assert.deepEqual(position('v7-extra', 'ariel'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(position('v7-extra', 'zanoba'), ['estimated', 'sharia-surroundings'])
+  assert.equal(council.characters.find(character => character.id === 'sylphiette').name['pt-BR'], 'Fitz')
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [

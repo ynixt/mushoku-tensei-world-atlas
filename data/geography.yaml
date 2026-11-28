@@ -409,6 +409,31 @@ places:
     kind: landmark
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/World_Map"
+  - id: "rosenburg"
+    name:
+      en-US: "Rosenburg"
+      pt-BR: "Rosenburg"
+    description:
+      en-US: "A city in the Duchy of Basherant reached by caravans traveling north from Asura."
+      pt-BR: "Uma cidade do Ducado de Basherant alcançada por caravanas que viajam ao norte a partir de Asura."
+    point:
+      - 0.215
+      - 0.117
+    kind: "city"
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent#Duchy_of_Basherant"
+  - id: "galgau-ruins"
+    name:
+      en-US: "Galgau Ruins"
+      pt-BR: "Ruínas Galgau"
+    description:
+      en-US: "A former fortress with galleries beneath the mountains, reached by a stream south of Rosenburg."
+      pt-BR: "Uma antiga fortaleza com galerias sob as montanhas, acessível por um riacho ao sul de Rosenburg."
+    point:
+      - 0.216
+      - 0.146
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_7/Summary#Chapter_3:_Quagmire_Rudeus"
 areas:
   - id: roa-surroundings
     name:
@@ -1228,6 +1253,136 @@ areas:
         - 0.908
       - - 0.249
         - 0.889
+  - id: "basherant-region"
+    name:
+      en-US: "Duchy of Basherant"
+      pt-BR: "Ducado de Basherant"
+    polygon:
+      - - 0.164
+        - 0.09412
+      - - 0.17333
+        - 0.11275
+      - - 0.19
+        - 0.11863
+      - - 0.202
+        - 0.14216
+      - - 0.22533
+        - 0.15588
+      - - 0.25
+        - 0.1451
+      - - 0.26667
+        - 0.10196
+      - - 0.24933
+        - 0.08627
+      - - 0.214
+        - 0.06765
+      - - 0.18533
+        - 0.06569
+  - id: "rosenburg-surroundings"
+    name:
+      en-US: "Rosenburg and surroundings"
+      pt-BR: "Rosenburg e arredores"
+    polygon:
+      - - 0.196
+        - 0.108
+      - - 0.208
+        - 0.099
+      - - 0.225
+        - 0.1
+      - - 0.238
+        - 0.112
+      - - 0.231
+        - 0.131
+      - - 0.219
+        - 0.137
+      - - 0.2
+        - 0.128
+  - id: "lake-cucuru"
+    name:
+      en-US: "Lake Cucuru and shores"
+      pt-BR: "Lago Cucuru e margens"
+    polygon:
+      - - 0.214
+        - 0.087
+      - - 0.223
+        - 0.08
+      - - 0.236
+        - 0.084
+      - - 0.244
+        - 0.092
+      - - 0.233
+        - 0.102
+      - - 0.219
+        - 0.1
+  - id: "trier-forest"
+    name:
+      en-US: "Trier Forest"
+      pt-BR: "Floresta Trier"
+    polygon:
+      - - 0.181
+        - 0.101
+      - - 0.192
+        - 0.096
+      - - 0.204
+        - 0.104
+      - - 0.207
+        - 0.113
+      - - 0.197
+        - 0.124
+      - - 0.184
+        - 0.12
+      - - 0.177
+        - 0.111
+  - id: "eastern-northern-territories"
+    name:
+      en-US: "Northern Territories east of the Magic Nations"
+      pt-BR: "Territórios do Norte a leste das Nações Mágicas"
+    polygon:
+      - - 0.266
+        - 0.093
+      - - 0.295
+        - 0.083
+      - - 0.336
+        - 0.085
+      - - 0.374
+        - 0.082
+      - - 0.382
+        - 0.112
+      - - 0.409
+        - 0.143
+      - - 0.433
+        - 0.152
+      - - 0.417
+        - 0.193
+      - - 0.382
+        - 0.211
+      - - 0.337
+        - 0.197
+      - - 0.298
+        - 0.185
+      - - 0.258
+        - 0.164
+      - - 0.252
+        - 0.143
+  - id: "sharia-surroundings"
+    name:
+      en-US: "Sharia and surroundings"
+      pt-BR: "Sharia e arredores"
+    polygon:
+      - - 0.141
+        - 0.135
+      - - 0.151
+        - 0.124
+      - - 0.171
+        - 0.121
+      - - 0.183
+        - 0.136
+      - - 0.18
+        - 0.152
+      - - 0.165
+        - 0.166
+      - - 0.146
+        - 0.162
 characters:
   - id: "laws"
     name:
@@ -1549,6 +1704,71 @@ characters:
       en-US: "Badigadi"
       pt-BR: "Badigadi"
     wiki: "https://mushokutensei.fandom.com/wiki/Badigadi"
+  - id: "bruno"
+    name:
+      en-US: "Bruno"
+      pt-BR: "Bruno"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_7/Summary#Prologue"
+  - id: "suzanne"
+    name:
+      en-US: "Suzanne"
+      pt-BR: "Suzanne"
+    wiki: "https://mushokutensei.fandom.com/wiki/Suzanne"
+  - id: "sara"
+    name:
+      en-US: "Sara"
+      pt-BR: "Sara"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sara"
+  - id: "timothy"
+    name:
+      en-US: "Timothy"
+      pt-BR: "Timothy"
+    wiki: "https://mushokutensei.fandom.com/wiki/Timothy"
+  - id: "mimir"
+    name:
+      en-US: "Mimir"
+      pt-BR: "Mimir"
+    wiki: "https://mushokutensei.fandom.com/wiki/Mimir"
+  - id: "patris"
+    name:
+      en-US: "Patris"
+      pt-BR: "Patrice"
+    wiki: "https://mushokutensei.fandom.com/wiki/Patris"
+  - id: "soldat"
+    name:
+      en-US: "Soldat Heckler"
+      pt-BR: "Soldat Heckler"
+    wiki: "https://mushokutensei.fandom.com/wiki/Soldat_Heckler"
+  - id: "elise"
+    name:
+      en-US: "Elise"
+      pt-BR: "Elise"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Elise"
+  - id: "ellemoi"
+    name:
+      en-US: "Ellemoi Bluewolf"
+      pt-BR: "Ellemoi Bluewolf"
+    wiki: "https://mushokutensei.fandom.com/wiki/Princess_Ariel_Faction"
+  - id: "cleane"
+    name:
+      en-US: "Cleane Elrond"
+      pt-BR: "Cleane Elrond"
+    wiki: "https://mushokutensei.fandom.com/wiki/Princess_Ariel_Faction"
+  - id: "linia"
+    name:
+      en-US: "Linia Dedoldia"
+      pt-BR: "Linia Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Linia_Dedoldia"
+  - id: "pursena"
+    name:
+      en-US: "Pursena Adoldia"
+      pt-BR: "Pursena Adoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pursena_Adoldia"
+  - id: "jenius"
+    name:
+      en-US: "Jenius Halfas"
+      pt-BR: "Jinas Halfas"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jenius_Halfas"
 territories:
   - id: "asura-kingdom"
     name:

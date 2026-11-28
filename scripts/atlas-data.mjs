@@ -53,7 +53,7 @@ export function loadAtlas(directory = dataDirectory) {
   const volumes = readdirSync(directory, { withFileTypes: true })
     .filter(entry => entry.isDirectory() && entry.name.startsWith('volume-'))
     .map(({ name }) => {
-      const match = /^volume-([1-6])$/.exec(name)
+      const match = /^volume-([1-7])$/.exec(name)
       if (!match) throw new Error(`Invalid volume directory: ${name}`)
       const sections = Object.entries(volumeSections).map(([section, schema]) => [
         section, readYaml(directory, `${name}/${section}.yaml`, schema),

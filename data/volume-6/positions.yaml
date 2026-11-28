@@ -778,6 +778,7 @@
   target: "area"
   geometry: "rapan-surroundings"
   from: "kurasuma-kishirika"
+  through: "ranoa-ariel-recruitment"
   revealed: "v6-interlude"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
@@ -785,3 +786,55 @@
   reason:
     en-US: "Kishirika sees Zenith in the Rapan area and suggests she may be in a labyrinth. Her sight cannot establish which location within the area."
     pt-BR: "Kishirika vê Zenith na região de Rapan e sugere que ela pode estar em um labirinto. Sua visão não permite identificar o local exato dentro da região."
+- character: "paul"
+  certainty: "estimated"
+  target: "area"
+  geometry: "millishion-surroundings"
+  from: "rosenburg-arrival"
+  through: "trier-rescue"
+  revealed: "v6-interlude"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB interlude «The Two She Encountered» · Kishirika sees Paul, Lilia, Aisha and Norn living together in Millishion"
+  reason:
+    en-US: "The family has settled together in Millishion. Their shared home supports the estimate during Rudeus’s first months in the north."
+    pt-BR: "A família está instalada em Millishion. A moradia em comum sustenta a estimativa durante os primeiros meses de Rudeus no norte."
+- character: "norn"
+  certainty: "estimated"
+  target: "area"
+  geometry: "millishion-surroundings"
+  from: "rosenburg-arrival"
+  through: "trier-rescue"
+  revealed: "v6-interlude"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB interlude «The Two She Encountered» · Kishirika sees Paul, Lilia, Aisha and Norn living together in Millishion"
+  reason:
+    en-US: "The family has settled together in Millishion. Their shared home supports the estimate during Rudeus’s first months in the north."
+    pt-BR: "A família está instalada em Millishion. A moradia em comum sustenta a estimativa durante os primeiros meses de Rudeus no norte."
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "millishion-surroundings"
+  from: "rosenburg-arrival"
+  through: "trier-rescue"
+  revealed: "v6-interlude"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB interlude «The Two She Encountered» · Kishirika sees Paul, Lilia, Aisha and Norn living together in Millishion"
+  reason:
+    en-US: "The family has settled together in Millishion. Their shared home supports the estimate during Rudeus’s first months in the north."
+    pt-BR: "A família está instalada em Millishion. A moradia em comum sustenta a estimativa durante os primeiros meses de Rudeus no norte."
+- character: "aisha"
+  certainty: "estimated"
+  target: "area"
+  geometry: "millishion-surroundings"
+  from: "rosenburg-arrival"
+  through: "trier-rescue"
+  revealed: "v6-interlude"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB interlude «The Two She Encountered» · Kishirika sees Paul, Lilia, Aisha and Norn living together in Millishion"
+  reason:
+    en-US: "The family has settled together in Millishion. Their shared home supports the estimate during Rudeus’s first months in the north."
+    pt-BR: "A família está instalada em Millishion. A moradia em comum sustenta a estimativa durante os primeiros meses de Rudeus no norte."
