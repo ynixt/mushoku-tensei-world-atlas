@@ -30,7 +30,7 @@
   target: "area"
   geometry: "millishion-surroundings"
   from: "ranoa-cliff-confidence"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v9-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"

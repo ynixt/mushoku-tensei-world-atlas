@@ -30,7 +30,7 @@
   target: "area"
   geometry: "ars-surroundings"
   from: "sharia-cabin-first-mission"
-  through: "sharia-asura-party-departure"
+  through: "ars-palace-reida-confrontation"
   revealed: "v16-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
@@ -43,7 +43,7 @@
   target: "area"
   geometry: "ars-surroundings"
   from: "sharia-cabin-first-mission"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v16-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
@@ -251,7 +251,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-cabin-luke-report"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v16-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
@@ -458,7 +458,7 @@
   target: "area"
   geometry: "demon-continent"
   from: "chaos-breaker-ariel-audience"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v16-07"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
@@ -728,7 +728,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-ghislaine-elinalise-reunion"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v16-09"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"

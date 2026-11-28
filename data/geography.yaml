@@ -538,6 +538,58 @@ places:
     kind: "landmark"
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_15/Summary#Chapter_6:_Preparations"
+  - id: "rikket"
+    name:
+      en-US: "Rikket"
+      pt-BR: "Rikket"
+    description:
+      en-US: "A trading town near Donati’s southern boundary. The marker indicates its approximate location."
+      pt-BR: "Uma cidade comercial perto do limite sul de Donati. O marcador indica sua localização aproximada."
+    point:
+      - 0.078
+      - 0.298
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_17/Summary#Chapter_6:_On_the_Road"
+  - id: "ars-silver-palace"
+    name:
+      en-US: "Silver Palace"
+      pt-BR: "Palácio de Prata"
+    description:
+      en-US: "The royal palace in central Ars, where the Asuran court meets."
+      pt-BR: "O palácio real no centro de Ars, onde se reúne a corte de Asura."
+    point:
+      - 0.119
+      - 0.332
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Asura_Kingdom#King.27s_Region"
+  - id: "sharia-ruquag-office"
+    name:
+      en-US: "Ruquag’s Mercenary Band Office"
+      pt-BR: "Sede do Bando Mercenário Ruato"
+    description:
+      en-US: "An office in Sharia’s adventurer district. The marker’s position within the city is approximate."
+      pt-BR: "Um escritório no bairro dos aventureiros de Sharia. A posição do marcador dentro da cidade é aproximada."
+    point:
+      - 0.172
+      - 0.135
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Rude_Mercenary_Company"
+  - id: "sharia-belfried-workshop"
+    name:
+      en-US: "Belfried’s Workshop"
+      pt-BR: "Oficina de Belfried"
+    description:
+      en-US: "An artisan’s workshop in Sharia. The marker’s position within the city is approximate."
+      pt-BR: "Uma oficina no bairro dos artesãos de Sharia. A posição do marcador dentro da cidade é aproximada."
+    point:
+      - 0.152
+      - 0.137
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Belfried"
 areas:
   - id: roa-surroundings
     name:
@@ -1632,6 +1684,67 @@ areas:
         - 0.107
       - - 0.175
         - 0.104
+  - id: "upper-jaw-northwest"
+    name:
+      en-US: "Northwestern Approach to the Upper Jaw"
+      pt-BR: "Acesso Noroeste à Mandíbula Superior"
+    polygon:
+      - - 0.06
+        - 0.176
+      - - 0.057
+        - 0.167
+      - - 0.068
+        - 0.168
+      - - 0.079
+        - 0.179
+      - - 0.081
+        - 0.19
+      - - 0.071
+        - 0.195
+      - - 0.06
+        - 0.192
+  - id: "asura-wyrm-whiskers"
+    name:
+      en-US: "Red Wyrm’s Whiskers"
+      pt-BR: "Bigodes do Dragão Vermelho"
+    polygon:
+      - - 0.064
+        - 0.198
+      - - 0.066
+        - 0.194
+      - - 0.082
+        - 0.199
+      - - 0.094
+        - 0.212
+      - - 0.097
+        - 0.224
+      - - 0.082
+        - 0.233
+      - - 0.071
+        - 0.226
+      - - 0.066
+        - 0.215
+  - id: "western-king-dragon-woodlands"
+    name:
+      en-US: "Western King Dragon Realm"
+      pt-BR: "Oeste do Reino do Rei Dragão"
+    polygon:
+      - - 0.243
+        - 0.636
+      - - 0.265
+        - 0.645
+      - - 0.292
+        - 0.671
+      - - 0.316
+        - 0.705
+      - - 0.324
+        - 0.739
+      - - 0.309
+        - 0.758
+      - - 0.289
+        - 0.738
+      - - 0.267
+        - 0.697
 characters:
   - id: "laws"
     name:
@@ -2273,6 +2386,86 @@ characters:
       en-US: "Paltempt"
       pt-BR: "Paltempt"
     wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Paramount_of_Darkness"
+  - id: "tristina-purplehorse"
+    name:
+      en-US: "Tristina Purplehorse"
+      pt-BR: "Tristina Purplehorse"
+    wiki: "https://mushokutensei.fandom.com/wiki/Tristina_Purplehorse"
+  - id: "wi-taa"
+    name:
+      en-US: "Wi Taa"
+      pt-BR: "Wi Taa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Wii_Taa"
+  - id: "nuckelgard"
+    name:
+      en-US: "Nucklegard"
+      pt-BR: "Nucklegard"
+    wiki: "https://mushokutensei.fandom.com/wiki/North_God_Style#North_King"
+  - id: "whiskers-bandit-guide"
+    name:
+      en-US: "Bandit guide"
+      pt-BR: "Guia dos bandidos"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Bandit_Leader"
+  - id: "james-boreas-greyrat"
+    name:
+      en-US: "James Boreas Greyrat"
+      pt-BR: "James Boreas Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#James_Boreas_Greyrat"
+  - id: "lara"
+    name:
+      en-US: "Lara Greyrat"
+      pt-BR: "Lara Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Lara_Greyrat"
+  - id: "clive"
+    name:
+      en-US: "Clive Grimoire"
+      pt-BR: "Clive Grimor"
+    wiki: "https://mushokutensei.fandom.com/wiki/Clive_Grimoire"
+  - id: "angelique-curenttale"
+    name:
+      en-US: "Angelique Curenttale"
+      pt-BR: "Angelique Currenttale"
+    wiki: "https://mushokutensei.fandom.com/wiki/Angelique_Curenttale"
+  - id: "pham-haindora"
+    name:
+      en-US: "Pham Haindora"
+      pt-BR: "Pham Haindora"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pham_Haindora"
+  - id: "dochil"
+    name:
+      en-US: "Dochil"
+      pt-BR: "Dochil"
+    wiki: "https://mushokutensei.fandom.com/wiki/Dochil"
+  - id: "rayfort"
+    name:
+      en-US: "Rayfort"
+      pt-BR: "Rayfort"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rayfort"
+  - id: "mi-nal"
+    name:
+      en-US: "Mi’nal"
+      pt-BR: "Mi’nal"
+    wiki: "https://mushokutensei.fandom.com/wiki/Mi%27nal"
+  - id: "grannel-zafin-asura"
+    name:
+      en-US: "Grannel Zafin Asura"
+      pt-BR: "Grannel Zafin Asura"
+    wiki: "https://mushokutensei.fandom.com/wiki/Grabell_Zafin_Asura#Primary_Information"
+  - id: "belfried"
+    name:
+      en-US: "Belfried"
+      pt-BR: "Belfried"
+    wiki: "https://mushokutensei.fandom.com/wiki/Belfried"
+  - id: "kanalna"
+    name:
+      en-US: "Kanalna"
+      pt-BR: "Kanaluna"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_18/Summary#Chapter_9:_The_Case_of_the_Jerky_Thief"
+  - id: "ruquag-lion-escort"
+    name:
+      en-US: "Lion-faced mercenary"
+      pt-BR: "Mercenário com rosto de leão"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rude_Mercenary_Company"
 territories:
   - id: "asura-kingdom"
     name:

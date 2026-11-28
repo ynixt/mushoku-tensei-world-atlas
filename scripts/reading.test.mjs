@@ -78,7 +78,8 @@ test('the EPUB review shows people supported by the selected scene and respects 
   assert.deepEqual(group('v3-10', 'rikarisu'), ['eris', 'jalil', 'meicel', 'nokopara', 'rudeus', 'ruijerd', 'vizquel'])
   assert.deepEqual(group('v3-11', 'rikarisu'), ['eris', 'jalil', 'nokopara', 'rudeus', 'ruijerd', 'vizquel'])
   assert.deepEqual(group('v3-12', 'petrified-forest'), ['blaze', 'eris', 'kurt', 'rudeus', 'ruijerd'])
-  assert.ok(atlas.chapters.every((_, index) => resolve(index).positions.length > 0))
+  const unmappedChapters = atlas.chapters.filter((_, index) => resolve(index).positions.length === 0)
+  assert.deepEqual(unmappedChapters.map(chapter => chapter.id), ['v17-extra'])
 })
 
 test('the departure and arrival show Sylphy and the Greyrat household at the supported precision', () => {
@@ -547,6 +548,69 @@ test('volume 16 follows the guardian beast, the Library Labyrinth visit, and the
   assert.deepEqual(location('v16-extra', 'ghislaine'), ['confirmed', 'sharia'])
   assert.deepEqual(location('v16-extra', 'elinalise'), ['confirmed', 'sharia'])
   assert.ok(at('v16-extra').moment.order < at('v16-09').moment.order)
+})
+
+test('volume 17 follows the Asura expedition and keeps the unnamed tavern unmapped', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => at(id).positions.find(item => item.character === character)
+  const location = (id, character) => {
+    const item = position(id, character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.ok(at('v16-09').moment.order < at('v17-01').moment.order)
+  assert.deepEqual(location('v17-01', 'rudeus'), ['confirmed', 'upper-jaw-northwest'])
+  assert.deepEqual(location('v17-02', 'wi-taa'), ['confirmed', 'asura-wyrm-whiskers'])
+  assert.equal(position('v17-03', 'tristina-purplehorse'), undefined)
+  assert.deepEqual(location('v17-04', 'orsted'), ['confirmed', 'asura-wyrm-whiskers'])
+  assert.equal(position('v17-05', 'tristina-purplehorse').alias.name['pt-BR'], 'Triss')
+  assert.deepEqual(location('v17-06', 'ariel'), ['confirmed', 'rikket'])
+  assert.deepEqual(location('v17-06', 'roxy'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v17-07', 'isolde-cluel'), ['confirmed', 'ars'])
+  assert.deepEqual(location('v17-08', 'nuckelgard'), ['confirmed', 'ars'])
+  assert.equal(position('v17-09', 'wi-taa'), undefined)
+  assert.equal(position('v17-09', 'tristina-purplehorse').alias, undefined)
+  assert.deepEqual(location('v17-09', 'perugius'), ['confirmed', 'ars-silver-palace'])
+  assert.deepEqual(location('v17-10', 'orsted'), ['confirmed', 'ars-silver-palace'])
+  assert.equal(position('v17-11', 'darius'), undefined)
+  assert.deepEqual(location('v17-12', 'orsted'), ['confirmed', 'ars'])
+  assert.deepEqual(location('v17-13', 'ghislaine'), ['confirmed', 'ars'])
+  assert.deepEqual(location('v17-14', 'ghislaine'), ['estimated', 'ars-surroundings'])
+  assert.deepEqual(location('v17-14', 'sacred-beast'), ['confirmed', 'sharia-greyrat-house'])
+  assert.equal(at('v17-extra').moment.date.kind, 'unknown')
+  assert.deepEqual(at('v17-extra').positions, [])
+})
+
+test('volume 18 distinguishes the births, the visits to Doldia, and the return to Sharia', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => at(id).positions.find(item => item.character === character)
+  const location = (id, character) => {
+    const item = position(id, character)
+    return item && [item.certainty, item.geometry]
+  }
+
+  assert.equal(position('v17-14', 'lara'), undefined)
+  assert.equal(at('v18-prologue').moment.date.year, 426)
+  assert.deepEqual(location('v18-prologue', 'lara'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v18-01', 'pham-haindora'), ['confirmed', 'western-king-dragon-woodlands'])
+  assert.deepEqual(location('v18-02', 'linia'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v18-03', 'grannel-zafin-asura'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v18-04', 'orsted'), ['confirmed', 'sharia-workshop-cabin'])
+  assert.deepEqual(location('v18-07', 'aisha'), ['confirmed', 'sharia-ruquag-office'])
+  assert.equal(position('v18-07', 'pursena'), undefined)
+  assert.deepEqual(location('v18-08', 'sacred-beast'), ['confirmed', 'dedoldia'])
+  assert.equal(position('v18-08', 'gustav'), undefined)
+  assert.deepEqual(location('v18-09', 'pursena'), ['confirmed', 'dedoldia'])
+  assert.deepEqual(location('v18-10', 'pursena'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v18-10', 'belfried'), ['confirmed', 'sharia-belfried-workshop'])
+  assert.deepEqual(location('v18-11', 'juliette'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v18-12', 'zanoba'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v18-12', 'clive'), ['confirmed', 'ranoa-academy'])
+  assert.equal(at('v18-12').moment.date.year, 427)
 })
 
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {

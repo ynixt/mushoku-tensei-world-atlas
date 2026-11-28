@@ -1,6 +1,6 @@
 # Mushoku Tensei World Atlas
 
-An unofficial interactive map for readers of *Mushoku Tensei: Jobless Reincarnation*. Choose your chapter to see where characters are and track what the story has revealed about the world so far. The atlas covers **volumes 1–16** of the main light novel in English and Brazilian Portuguese.
+An unofficial interactive map for readers of *Mushoku Tensei: Jobless Reincarnation*. Choose your chapter to see where characters are and track what the story has revealed about the world so far. The atlas covers **volumes 1–18** of the main light novel in English and Brazilian Portuguese.
 
 ### [Click here to see the interactive map](https://ynixt.github.io/mushoku-tensei-world-atlas/)
 

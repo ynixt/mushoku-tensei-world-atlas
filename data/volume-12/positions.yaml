@@ -1091,7 +1091,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-family-conversation"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v12-15"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
@@ -1104,7 +1104,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-family-conversation"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v12-15"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
@@ -1130,7 +1130,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-family-conversation"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v12-15"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
@@ -1206,7 +1206,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-visit-to-pauls-grave"
-  through: "sharia-asura-party-departure"
+  through: "sharia-return-from-asura"
   revealed: "v12-16"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
