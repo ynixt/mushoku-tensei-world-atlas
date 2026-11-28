@@ -30,7 +30,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "pipin-university-invitation"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -179,7 +179,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -192,7 +192,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -205,7 +205,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -218,7 +218,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -231,7 +231,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -257,7 +257,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -270,7 +270,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -283,7 +283,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-first-day"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-03"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -473,7 +473,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-juliette"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -486,7 +486,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-juliette"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -544,7 +544,7 @@
   target: "area"
   geometry: "dedoldia-surroundings"
   from: "ranoa-broken-figurine"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-07"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
@@ -557,7 +557,7 @@
   target: "area"
   geometry: "dedoldia-surroundings"
   from: "ranoa-broken-figurine"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v8-07"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"

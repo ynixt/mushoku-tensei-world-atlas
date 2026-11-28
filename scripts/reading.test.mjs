@@ -331,6 +331,38 @@ test('volume 9 follows the school term, the Hail Forest trip and the Sword Sanct
   assert.equal(location('v9-extra', 'badigadi'), undefined)
 })
 
+test('volume 10 follows the move to the Sharia house and the East Port flashback', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const location = (id, character) => {
+    const position = at(id).positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+  const houseDescription = id => at(id).places.find(place => place.id === 'sharia-greyrat-house').description['en-US']
+
+  assert.deepEqual(location('v10-01', 'rudeus'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v10-02', 'rudeus'), ['confirmed', 'sharia-greyrat-house'])
+  assert.match(houseDescription('v10-02'), /kept buyers away/)
+  assert.match(houseDescription('v10-03'), /workshop/)
+  assert.deepEqual(location('v10-04', 'balda'), ['confirmed', 'sharia-greyrat-house'])
+  assert.equal(location('v10-05', 'balda'), undefined)
+  assert.deepEqual(location('v10-06', 'ellemoi'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v10-08', 'ellemoi'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v10-09', 'zenith'), ['estimated', 'rapan-surroundings'])
+  assert.equal(location('v10-09', 'paul'), undefined)
+  assert.deepEqual(location('v10-10', 'nanahoshi'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v10-11', 'nanahoshi'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v10-12', 'norn'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v10-12', 'ruijerd'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v10-side', 'auber-corbett'), ['confirmed', 'holy-land-of-swords'])
+  assert.equal(location('v10-side', 'norn'), undefined)
+  assert.deepEqual(location('v10-extra', 'paul'), ['confirmed', 'east-port'])
+  assert.deepEqual(location('v10-extra', 'ruijerd'), ['confirmed', 'east-port'])
+  assert.deepEqual(location('v10-extra', 'aisha'), ['confirmed', 'east-port'])
+  assert.ok(at('v10-extra').moment.order < at('v10-01').moment.order)
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [

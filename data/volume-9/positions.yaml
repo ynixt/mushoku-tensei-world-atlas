@@ -30,7 +30,7 @@
   target: "area"
   geometry: "millishion-surroundings"
   from: "ranoa-cliff-confidence"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v9-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
@@ -251,7 +251,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-badigadi-duel"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v9-04"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
@@ -299,7 +299,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-nanahoshi-partnership"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v9-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
@@ -597,7 +597,7 @@
   target: "area"
   geometry: "sword-sanctuary-surroundings"
   from: "sword-sanctuary-eris-audience"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v9-extra"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
@@ -610,7 +610,7 @@
   target: "area"
   geometry: "sword-sanctuary-surroundings"
   from: "sword-sanctuary-eris-audience"
-  through: "ranoa-return-from-hail-forest"
+  through: "sharia-ruijerd-farewell"
   revealed: "v9-extra"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"

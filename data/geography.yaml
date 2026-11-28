@@ -96,6 +96,19 @@ places:
     kind: landmark
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/Ranoa_Magic_Academy"
+  - id: "sharia-greyrat-house"
+    name:
+      en-US: "Old Mansion in Sharia"
+      pt-BR: "Mansão Antiga de Sharia"
+    description:
+      en-US: "A mansion in Sharia’s residential district, within walking distance of the university."
+      pt-BR: "Uma mansão no distrito residencial de Sharia, a uma caminhada da universidade."
+    point:
+      - 0.158
+      - 0.148
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Greyrat_House"
   - id: holy-land-of-swords
     name:
       en-US: Holy Land of Swords
@@ -1858,6 +1871,16 @@ characters:
       en-US: "Gal Farion"
       pt-BR: "Gall Falion"
     wiki: "https://mushokutensei.fandom.com/wiki/Gal_Farion"
+  - id: "balda"
+    name:
+      en-US: "Balda of Great Cave"
+      pt-BR: "Balda do Largo Vazio"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Balda"
+  - id: "auber-corbett"
+    name:
+      en-US: "Auber Corbett"
+      pt-BR: "Auber Corbett"
+    wiki: "https://mushokutensei.fandom.com/wiki/Auber_Corvette"
 territories:
   - id: "asura-kingdom"
     name:
@@ -2112,6 +2135,7 @@ territories:
     places:
       - sharia
       - ranoa-academy
+      - sharia-greyrat-house
     source:
       url: https://mushokutensei.fandom.com/wiki/Central_Continent
       locator: North · Kingdom of Ranoa and Sharia
