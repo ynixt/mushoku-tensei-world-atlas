@@ -590,6 +590,110 @@ places:
     kind: "landmark"
     detail: true
     wiki: "https://mushokutensei.fandom.com/wiki/Belfried"
+  - id: "fort-karon"
+    name:
+      en-US: "Fort Karon"
+      pt-BR: "Forte Karon"
+    description:
+      en-US: "A stronghold in northern Shirone, at a fork in two rivers on the approach from Bista. Its map position is approximate."
+      pt-BR: "Fortificação no norte de Shirone, na confluência de dois rios na rota que vem de Bista. Sua posição no mapa é aproximada."
+    point:
+      - 0.383
+      - 0.493
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_19/Summary"
+  - id: "aluce"
+    name:
+      en-US: "Aluce"
+      pt-BR: "Aluce"
+    description:
+      en-US: "A settlement of the Skyfolk on the Divine Continent, northeast of the Greyrats’ ascent. Its map position is approximate."
+      pt-BR: "Povoado do Povo do Céu no Continente Celestial, a nordeste do ponto de subida dos Greyrat. Sua posição no mapa é aproximada."
+    point:
+      - 0.589
+      - 0.094
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary"
+  - id: "mount-aluce"
+    name:
+      en-US: "Mount Aluce"
+      pt-BR: "Monte Aluce"
+    description:
+      en-US: "A mountain on the Divine Continent with a sanctuary and a font. Its map position is approximate."
+      pt-BR: "Montanha do Continente Celestial com um santuário e uma fonte batismal. Sua posição no mapa é aproximada."
+    point:
+      - 0.612
+      - 0.076
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary"
+  - id: "irel"
+    name:
+      en-US: "Irel"
+      pt-BR: "Irel"
+    description:
+      en-US: "Biheiril’s second city, on the edge of the forest south of the capital. Its map position is approximate."
+      pt-BR: "Segunda cidade de Biheiril, na orla da floresta ao sul da capital. Sua posição no mapa é aproximada."
+    point:
+      - 0.467
+      - 0.234
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: "heirul"
+    name:
+      en-US: "Heirul"
+      pt-BR: "Heirul"
+    description:
+      en-US: "Biheiril’s third city, a port east of the capital with connections to Ogre Island. Its map position is approximate."
+      pt-BR: "Terceira cidade de Biheiril, um porto a leste da capital com ligações à Ilha dos Ogros. Sua posição no mapa é aproximada."
+    point:
+      - 0.492
+      - 0.194
+    kind: "port"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: "earthwyrm-ravine"
+    name:
+      en-US: "Earthwyrm Ravine"
+      pt-BR: "Ravina do Dragão da Terra"
+    description:
+      en-US: "A ravine west of Irel on the way into the Forest of No Return. Its map position is approximate."
+      pt-BR: "Ravina a oeste de Irel, no caminho para a Floresta Sem Retorno. Sua posição no mapa é aproximada."
+    point:
+      - 0.445
+      - 0.228
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary"
+  - id: "superd-village"
+    name:
+      en-US: "Superd Village"
+      pt-BR: "Vila Superd"
+    description:
+      en-US: "A settlement in the Forest of No Return, on the far side of Earthwyrm Ravine from Irel. Its map position is approximate."
+      pt-BR: "Povoado da Floresta Sem Retorno, do outro lado da Ravina do Dragão da Terra para quem vem de Irel. Sua posição no mapa é aproximada."
+    point:
+      - 0.432
+      - 0.221
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary"
+  - id: "superd-new-settlement"
+    name:
+      en-US: "New Superd Settlement"
+      pt-BR: "Novo Povoado Superd"
+    description:
+      en-US: "After the battle, the Superd move and rebuild near the edge of the forest by Earthwyrm Ravine. Its map position is approximate."
+      pt-BR: "Após a batalha, os Superd se mudam e reconstroem o povoado na borda da floresta junto à Ravina do Dragão da Terra. Sua posição no mapa é aproximada."
+    point:
+      - 0.442
+      - 0.207
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary"
 areas:
   - id: roa-surroundings
     name:
@@ -1745,6 +1849,141 @@ areas:
         - 0.738
       - - 0.267
         - 0.697
+  - id: "begaritt-continent"
+    name:
+      en-US: "Begaritt Continent"
+      pt-BR: "Continente Begaritt"
+    polygon:
+      - - 0.049
+        - 0.575
+      - - 0.104
+        - 0.617
+      - - 0.146
+        - 0.704
+      - - 0.211
+        - 0.806
+      - - 0.282
+        - 0.856
+      - - 0.361
+        - 0.871
+      - - 0.407
+        - 0.901
+      - - 0.276
+        - 0.951
+      - - 0.158
+        - 0.951
+      - - 0.082
+        - 0.9
+      - - 0.067
+        - 0.78
+      - - 0.038
+        - 0.684
+  - id: "divine-continent"
+    name:
+      en-US: "Divine Continent"
+      pt-BR: "Continente Celestial"
+    polygon:
+      - - 0.537
+        - 0.117
+      - - 0.545
+        - 0.092
+      - - 0.574
+        - 0.069
+      - - 0.604
+        - 0.047
+      - - 0.642
+        - 0.053
+      - - 0.675
+        - 0.074
+      - - 0.711
+        - 0.101
+      - - 0.691
+        - 0.11
+      - - 0.658
+        - 0.108
+      - - 0.625
+        - 0.101
+      - - 0.592
+        - 0.107
+      - - 0.56
+        - 0.121
+  - id: "biheiril-region"
+    name:
+      en-US: "Biheiril Kingdom"
+      pt-BR: "Reino de Biheiril"
+    polygon:
+      - - 0.41933
+        - 0.14118
+      - - 0.44333
+        - 0.12941
+      - - 0.47733
+        - 0.13627
+      - - 0.50333
+        - 0.12255
+      - - 0.54467
+        - 0.11078
+      - - 0.54733
+        - 0.15098
+      - - 0.50867
+        - 0.1951
+      - - 0.492
+        - 0.25196
+      - - 0.462
+        - 0.28137
+      - - 0.438
+        - 0.25588
+      - - 0.424
+        - 0.21961
+  - id: "biheiril-forest-no-return"
+    name:
+      en-US: "Forest of No Return"
+      pt-BR: "Floresta Sem Retorno"
+    polygon:
+      - - 0.421
+        - 0.203
+      - - 0.433
+        - 0.195
+      - - 0.449
+        - 0.206
+      - - 0.457
+        - 0.222
+      - - 0.455
+        - 0.239
+      - - 0.443
+        - 0.254
+      - - 0.43
+        - 0.241
+      - - 0.423
+        - 0.224
+  - id: "ringus-sea"
+    name:
+      en-US: "Ringus Sea"
+      pt-BR: "Mar de Ringus"
+    polygon:
+      - - 0.546
+        - 0.28
+      - - 0.611
+        - 0.236
+      - - 0.71
+        - 0.236
+      - - 0.752
+        - 0.345
+      - - 0.791
+        - 0.48
+      - - 0.78
+        - 0.6
+      - - 0.711
+        - 0.717
+      - - 0.63
+        - 0.771
+      - - 0.505
+        - 0.77
+      - - 0.455
+        - 0.643
+      - - 0.432
+        - 0.512
+      - - 0.447
+        - 0.393
 characters:
   - id: "laws"
     name:
@@ -2466,6 +2705,211 @@ characters:
       en-US: "Lion-faced mercenary"
       pt-BR: "Mercenário com rosto de leão"
     wiki: "https://mushokutensei.fandom.com/wiki/Rude_Mercenary_Company"
+  - id: "benedikte"
+    name:
+      en-US: "Benedikte Kingdragon"
+      pt-BR: "Benedikte Kingdragon"
+    wiki: "https://mushokutensei.fandom.com/wiki/Benedikte_Kingdragon"
+  - id: "garrick-babriti"
+    name:
+      en-US: "Garrick Babriti"
+      pt-BR: "Garrick Babriti"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_19/Summary#Chapter_5:_Fort_Karon"
+  - id: "general-jade"
+    name:
+      en-US: "General Jade"
+      pt-BR: "General Jade"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jade"
+  - id: "bista-captive"
+    name:
+      en-US: "Bista Royal Captive"
+      pt-BR: "Prisioneiro da Família Real de Bista"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_19/Summary#Chapter_7:_The_Battle"
+  - id: "ars-greyrat"
+    name:
+      en-US: "Ars Greyrat"
+      pt-BR: "Ars Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Ars_Greyrat"
+  - id: "brooklyn-von-elsass"
+    name:
+      en-US: "Brooklyn von Elsass"
+      pt-BR: "Brooklyn von Elsass"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_20/Summary#Chapter_4:_Cliff_and_Zanoba's_Graduation_Ceremony"
+  - id: "claire-latria"
+    name:
+      en-US: "Claire Latria"
+      pt-BR: "Claire Latria"
+    wiki: "https://mushokutensei.fandom.com/wiki/Claire_Latreia"
+  - id: "ander-berkeley"
+    name:
+      en-US: "Ander Berkeley"
+      pt-BR: "Ander Berkeley"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_20/Summary#Chapter_8:_The_House_of_Latria"
+  - id: "wendy"
+    name:
+      en-US: "Wendy"
+      pt-BR: "Wendy"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_20/Summary#Chapter_9:_Headquarters_of_the_Millis_Church"
+  - id: "carlisle-latria"
+    name:
+      en-US: "Carlisle Latria"
+      pt-BR: "Carlisle Latria"
+    wiki: "https://mushokutensei.fandom.com/wiki/Carlisle_Latreia"
+  - id: "leblanc-mcfarlane"
+    name:
+      en-US: "Leblanc McFarlane"
+      pt-BR: "Leblanc McFarlane"
+    wiki: "https://mushokutensei.fandom.com/wiki/Leblanc_McFarlane"
+  - id: "bellemond-nash-vennik"
+    name:
+      en-US: "Bellemond Nash Vennik"
+      pt-BR: "Bellemond Nash Vennik"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Chapter_5:_What’s_Stopping_You?"
+  - id: "railbard"
+    name:
+      en-US: "Railbard"
+      pt-BR: "Railbard"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Chapter_5:_What’s_Stopping_You?"
+  - id: "dusklight-morchite"
+    name:
+      en-US: "Dusklight Morchite"
+      pt-BR: "Dusklight Morchite"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Extra_Chapter:_Therese_Looks_for_a_Husband"
+  - id: "rubbish-sweeper"
+    name:
+      en-US: "Rubbish Sweeper"
+      pt-BR: "Varredor de Lixo"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Chapter_3:_Flip_the_Board_and_Take_the_King"
+  - id: "nurse"
+    name:
+      en-US: "Nurse"
+      pt-BR: "Nurse"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Extra_Chapter:_The_Berserker_Sword_King_and_the_Blessed_Child"
+  - id: "pax-ii"
+    name:
+      en-US: "Pax II"
+      pt-BR: "Pax II"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pax_Shirone_II"
+  - id: "stelvio-kingdragon"
+    name:
+      en-US: "Stelvio von Kingdragon"
+      pt-BR: "Stelvio von Kingdragon"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_5:_The_King_of_the_King_Dragon_Realm"
+  - id: "kirkland-kingdragon"
+    name:
+      en-US: "Kirkland von Kingdragon"
+      pt-BR: "Kirkland von Kingdragon"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_5:_The_King_of_the_King_Dragon_Realm"
+  - id: "dohga"
+    name:
+      en-US: "Dohga"
+      pt-BR: "Dohga"
+    wiki: "https://mushokutensei.fandom.com/wiki/Dohga"
+  - id: "sylvester-ifrit"
+    name:
+      en-US: "Sylvester Ifrit"
+      pt-BR: "Sylvester Ifrit"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_4:_The_Naughtiest_Kid"
+  - id: "chandle-von-grandeur"
+    name:
+      en-US: "Chandle von Grandeur"
+      pt-BR: "Chandle von Grandeur"
+    wiki: "https://mushokutensei.fandom.com/wiki/Chandle_von_Grandeur"
+  - id: "calina"
+    name:
+      en-US: "Calina of the Wind"
+      pt-BR: "Calina do Vento"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_7:_Dueling_Atofe’s_Ultimate_Four"
+  - id: "benebene"
+    name:
+      en-US: "Benebene of the Water"
+      pt-BR: "Benebene da Água"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_7:_Dueling_Atofe’s_Ultimate_Four"
+  - id: "arcantos"
+    name:
+      en-US: "Arcantos of the Flame"
+      pt-BR: "Arcantos da Chama"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_9:_Princess_Rudeus_Enters_the_Fray"
+  - id: "sieghart"
+    name:
+      en-US: "Sieghart Greyrat"
+      pt-BR: "Sieghart Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sieghart_Saladin_Greyrat"
+  - id: "aluce-elder"
+    name:
+      en-US: "Elder of Aluce"
+      pt-BR: "Ancião de Aluce"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary#Chapter_3:_Aluce,_City_of_the_Divine_Continent"
+  - id: "glanze"
+    name:
+      en-US: "Glanze"
+      pt-BR: "Glanze"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary#Chapter_9:_A_North_God,_a_Mercenary,_and_More…"
+  - id: "alexander-rybak"
+    name:
+      en-US: "Alexander Rybak"
+      pt-BR: "Alexander Rybak"
+    wiki: "https://mushokutensei.fandom.com/wiki/Alexander_Ryback"
+  - id: "sandor-von-grandeur"
+    name:
+      en-US: "Sándor von Grandeur"
+      pt-BR: "Sándor von Grandeur"
+    wiki: "https://mushokutensei.fandom.com/wiki/Alex_Ryback"
+  - id: "irel-informant"
+    name:
+      en-US: "Irel Tavern Informant"
+      pt-BR: "Informante da Taverna de Irel"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary#Chapter_2:_A_Sought-After_Item"
+  - id: "superd-scout"
+    name:
+      en-US: "Superd Scout"
+      pt-BR: "Batedor Superd"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary#Chapter_3:_A_Sought-After_Person"
+  - id: "superd-village-chief"
+    name:
+      en-US: "Superd Village Chief"
+      pt-BR: "Chefe da Vila Superd"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary#Chapter_4:_The_Superd_Village"
+  - id: "vita"
+    name:
+      en-US: "Abyssal King Vita"
+      pt-BR: "Rei Abissal Vita"
+    wiki: "https://mushokutensei.fandom.com/wiki/Abyssal_King_Vita"
+  - id: "biheiril-king"
+    name:
+      en-US: "King of Biheiril"
+      pt-BR: "Rei de Biheiril"
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: "fariastia"
+    name:
+      en-US: "Fariastia"
+      pt-BR: "Fariastia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Fariastia"
+  - id: "ogre-god-marta"
+    name:
+      en-US: "Ogre God Marta"
+      pt-BR: "Deus Ogro Marta"
+    wiki: "https://mushokutensei.fandom.com/wiki/Marta"
+  - id: "feris-greyrat"
+    name:
+      en-US: "Feris Greyrat"
+      pt-BR: "Feris Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Feris_Greyrat"
+  - id: "roland-greyrat"
+    name:
+      en-US: "Roland Greyrat"
+      pt-BR: "Roland Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary#Story_1:_The_Final_Dream"
+  - id: "jed-bluewolf"
+    name:
+      en-US: "Jed Bluewolf"
+      pt-BR: "Jed Bluewolf"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary#Appendix:_The_Asuran_Kingdom's_Dossier_on_Rudeus_Greyrat"
+  - id: "clule-elrond"
+    name:
+      en-US: "Clule Elrond"
+      pt-BR: "Clule Elrond"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary#Appendix:_The_Asuran_Kingdom's_Dossier_on_Rudeus_Greyrat"
 territories:
   - id: "asura-kingdom"
     name:

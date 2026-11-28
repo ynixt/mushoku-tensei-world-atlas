@@ -107,6 +107,14 @@ test('the reading index starts every volume at chapter one and preserves the rem
     [...numbered(9), 'extra'],
     [...numbered(14), 'extra'],
     ['prologue', ...numbered(12)],
+    ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', 'extra'],
+    ['01', '02', '03', '04', 'interlude-1', 'interlude-2', '05', '06', '07', '08', '09', '10'],
+    ['01', '02', '03', '04', '05', '06', '07', '08', 'extra-1', 'extra-2', 'extra-3'],
+    ['01', '02', '03', '04', '05', 'interlude-1', '06', '07', '08', '09', '10', 'interlude-2', '11', 'extra'],
+    ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', 'extra'],
+    ['01', '02', '03', '04', '05', '06', '07', 'interlude-1', 'interlude-2', '08', '09', '10'],
+    ['01', '02', '03', '04', '05', '06', '07', '08', '09', 'interlude-1', 'interlude-2'],
+    ['01', '02', '03', '04', 'story-1', 'story-2', 'story-3', 'appendix', 'afterword', 'epilogue'],
   ].flatMap((volume, index) => volume.map(id => `v${index + 1}-${id}`))
   assert.deepEqual(loadAtlas().chapters.map(chapter => chapter.id), expected)
 })

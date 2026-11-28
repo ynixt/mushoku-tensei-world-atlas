@@ -79,7 +79,9 @@ test('the EPUB review shows people supported by the selected scene and respects 
   assert.deepEqual(group('v3-11', 'rikarisu'), ['eris', 'jalil', 'nokopara', 'rudeus', 'ruijerd', 'vizquel'])
   assert.deepEqual(group('v3-12', 'petrified-forest'), ['blaze', 'eris', 'kurt', 'rudeus', 'ruijerd'])
   const unmappedChapters = atlas.chapters.filter((_, index) => resolve(index).positions.length === 0)
-  assert.deepEqual(unmappedChapters.map(chapter => chapter.id), ['v17-extra'])
+  assert.deepEqual(unmappedChapters.map(chapter => chapter.id), [
+    'v17-extra', 'v26-story-3', 'v26-afterword', 'v26-epilogue',
+  ])
 })
 
 test('the departure and arrival show Sylphy and the Greyrat household at the supported precision', () => {
@@ -611,6 +613,183 @@ test('volume 18 distinguishes the births, the visits to Doldia, and the return t
   assert.deepEqual(location('v18-12', 'zanoba'), ['confirmed', 'ranoa-academy'])
   assert.deepEqual(location('v18-12', 'clive'), ['confirmed', 'ranoa-academy'])
   assert.equal(at('v18-12').moment.date.year, 427)
+})
+
+test('volume 19 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v19-07', 'bista-captive'), ['confirmed','fort-karon'])
+  assert.deepEqual(location('v19-07', 'ginger'), ['estimated','shirone-region'])
+  assert.deepEqual(location('v19-08', 'ginger'), ['confirmed','fort-karon'])
+  assert.deepEqual(location('v19-10', 'pax'), ['confirmed','ratakia'])
+  assert.equal(location('v19-11', 'pax'), undefined)
+  assert.equal(location('v19-12', 'ars-greyrat'), undefined)
+  assert.deepEqual(location('v19-13', 'ars-greyrat'), ['confirmed','sharia-greyrat-house'])
+  assert.deepEqual(location('v19-extra', 'pax'), ['confirmed','king-dragon-realm-region'])
+})
+
+test('volume 20 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v20-04', 'cliff'), ['confirmed','ranoa-academy'])
+  assert.deepEqual(location('v20-interlude-1', 'nina-farion'), ['confirmed','ars'])
+  assert.deepEqual(location('v20-interlude-2', 'aisha'), ['confirmed','sharia-greyrat-house'])
+  assert.deepEqual(location('v20-05', 'rudeus'), ['confirmed','ranoa-academy'])
+  assert.deepEqual(location('v20-06', 'aisha'), ['confirmed','millishion'])
+  assert.deepEqual(location('v20-07', 'harry'), ['estimated','millishion-surroundings'])
+  assert.deepEqual(location('v20-08', 'claire-latria'), ['confirmed','millishion'])
+  assert.deepEqual(location('v20-09', 'blessed-child'), ['confirmed','millishion'])
+  assert.deepEqual(location('v20-10', 'harry'), ['confirmed','millishion'])
+  assert.deepEqual(location('v20-10', 'sylphiette'), ['estimated','sharia-surroundings'])
+})
+
+test('volume 21 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v21-01', 'zenith'), ['estimated','millishion-surroundings'])
+  assert.deepEqual(location('v21-03', 'dusklight-morchite'), ['confirmed','millishion'])
+  assert.deepEqual(location('v21-04', 'zenith'), ['confirmed','millishion'])
+  assert.deepEqual(location('v21-05', 'leblanc-mcfarlane'), ['confirmed','millishion'])
+  assert.deepEqual(location('v21-07', 'geese'), ['confirmed','millishion'])
+  assert.equal(location('v21-08', 'geese'), undefined)
+  assert.equal(location('v21-08', 'therese'), undefined)
+  assert.deepEqual(location('v21-extra-1', 'therese'), ['confirmed','millishion'])
+  assert.deepEqual(location('v21-extra-3', 'geese'), ['confirmed','northern-central-continent'])
+})
+
+test('volume 22 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v22-02', 'pax-ii'), ['confirmed','wyvern'])
+  assert.deepEqual(location('v22-04', 'dohga'), ['confirmed','ars-silver-palace'])
+  assert.deepEqual(location('v22-06', 'roxy'), ['confirmed','fort-necross'])
+  assert.deepEqual(location('v22-07', 'calina'), ['confirmed','fort-necross'])
+  assert.deepEqual(location('v22-08', 'rudeus'), ['confirmed','fort-necross'])
+  assert.deepEqual(location('v22-09', 'arcantos'), ['confirmed','fort-necross'])
+  assert.deepEqual(location('v22-interlude-2', 'lara'), ['confirmed','migurd'])
+  assert.equal(location('v22-10', 'sieghart'), undefined)
+  assert.deepEqual(location('v22-11', 'sieghart'), ['confirmed','sharia-greyrat-house'])
+  assert.deepEqual(location('v22-extra', 'geese'), ['confirmed','begaritt-continent'])
+})
+
+test('volume 23 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v23-02', 'sieghart'), ['confirmed','divine-continent'])
+  assert.deepEqual(location('v23-03', 'sieghart'), ['confirmed','aluce'])
+  assert.deepEqual(location('v23-04', 'sieghart'), ['confirmed','mount-aluce'])
+  assert.deepEqual(location('v23-05', 'nanahoshi'), ['confirmed','chaos-breaker'])
+  assert.deepEqual(location('v23-06', 'nanahoshi'), ['confirmed','chaos-breaker'])
+  assert.equal(location('v23-07', 'gal-farion'), undefined)
+  assert.deepEqual(location('v23-07', 'jino-britts'), ['estimated','sword-sanctuary-surroundings'])
+  assert.deepEqual(location('v23-08', 'sara'), ['confirmed','strife-zone-region'])
+  assert.deepEqual(location('v23-09', 'soldat'), ['confirmed','strife-zone-region'])
+  assert.deepEqual(location('v23-10', 'geese'), ['confirmed','biheiril-region'])
+  assert.deepEqual(location('v23-extra', 'badigadi'), ['confirmed','biegoya'])
+})
+
+test('volume 24 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v24-02', 'dohga'), ['confirmed','irel'])
+  assert.deepEqual(location('v24-03', 'dohga'), ['confirmed','earthwyrm-ravine'])
+  assert.deepEqual(location('v24-04', 'ruijerd'), ['confirmed','superd-village'])
+  assert.deepEqual(location('v24-05', 'vita'), ['confirmed','superd-village'])
+  assert.equal(location('v24-06', 'vita'), undefined)
+  assert.deepEqual(location('v24-06', 'cliff'), ['confirmed','superd-village'])
+  assert.deepEqual(location('v24-interlude-1', 'cliff'), ['confirmed','sharia-greyrat-house'])
+  assert.deepEqual(location('v24-interlude-2', 'vita'), ['confirmed','divine-continent'])
+  assert.deepEqual(location('v24-08', 'gal-farion'), ['confirmed', 'biheiril'])
+  const audience = resolve(atlas.chapters.findIndex(chapter => chapter.id === 'v24-08'))
+  assert.equal(audience.positions.find(item => item.character === 'gal-farion').alias.name['en-US'], 'Galixon')
+  assert.deepEqual(location('v24-09', 'gal-farion'), ['confirmed','earthwyrm-ravine'])
+  assert.deepEqual(location('v24-10', 'fariastia'), ['confirmed','sharia-workshop-cabin'])
+  assert.deepEqual(location('v24-10', 'roxy'), ['confirmed','heirul'])
+})
+
+test('volume 25 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.equal(location('v25-01', 'dohga'), undefined)
+  assert.deepEqual(location('v25-02', 'dohga'), ['confirmed','earthwyrm-ravine'])
+  assert.deepEqual(location('v25-03', 'ogre-god-marta'), ['confirmed','earthwyrm-ravine'])
+  assert.deepEqual(location('v25-04', 'gal-farion'), ['confirmed','biheiril-forest-no-return'])
+  assert.equal(location('v25-05', 'gal-farion'), undefined)
+  assert.deepEqual(location('v25-05', 'alexander-rybak'), ['confirmed','biheiril-forest-no-return'])
+  assert.deepEqual(location('v25-06', 'atofe'), ['confirmed','biheiril-forest-no-return'])
+  assert.deepEqual(location('v25-07', 'alexander-rybak'), ['confirmed','earthwyrm-ravine'])
+  assert.equal(location('v25-08', 'alexander-rybak'), undefined)
+  assert.deepEqual(location('v25-09', 'badigadi'), ['confirmed','heirul'])
+  assert.deepEqual(location('v25-interlude-1', 'badigadi'), ['confirmed','ringus-sea'])
+  assert.deepEqual(location('v25-interlude-2', 'alexander-rybak'), ['confirmed','earthwyrm-ravine'])
+})
+
+test('volume 26 resolves positions across adjacent chapters', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const location = (id, character) => {
+    const reading = resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+    const position = reading.positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v26-01', 'ogre-god-marta'), ['confirmed','heirul'])
+  assert.equal(location('v26-02', 'ogre-god-marta'), undefined)
+  assert.deepEqual(location('v26-02', 'roxy'), ['confirmed','superd-village'])
+  assert.deepEqual(location('v26-03', 'geese'), ['confirmed','biheiril-forest-no-return'])
+  assert.deepEqual(location('v26-03', 'alexander-rybak'), ['confirmed','biheiril-forest-no-return'])
+  assert.equal(location('v26-04', 'geese'), undefined)
+  assert.deepEqual(location('v26-04', 'badigadi'), ['confirmed','earthwyrm-ravine'])
+  assert.deepEqual(location('v26-04', 'norn'), ['confirmed','superd-new-settlement'])
+  assert.deepEqual(location('v26-story-1', 'feris-greyrat'), ['confirmed','sharia-greyrat-house'])
+  assert.equal(location('v26-story-1', 'eris'), undefined)
+  assert.deepEqual(location('v26-story-2', 'rudeus'), ['confirmed','sharia'])
+  assert.equal(location('v26-story-3', 'rudeus'), undefined)
+  assert.deepEqual(location('v26-appendix', 'clule-elrond'), ['estimated','ars-surroundings'])
+  assert.equal(location('v26-afterword', 'rudeus'), undefined)
+  assert.equal(location('v26-epilogue', 'rudeus'), undefined)
 })
 
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
