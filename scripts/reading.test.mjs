@@ -363,6 +363,36 @@ test('volume 10 follows the move to the Sharia house and the East Port flashback
   assert.ok(at('v10-extra').moment.order < at('v10-01').moment.order)
 })
 
+test('volume 11 separates the household, the caravan and the church flashback', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const location = (id, character) => {
+    const position = at(id).positions.find(item => item.character === character)
+    return position && [position.certainty, position.geometry]
+  }
+
+  assert.deepEqual(location('v11-01', 'norn'), ['confirmed', 'sharia-greyrat-house'])
+  assert.deepEqual(location('v11-02', 'norn'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v11-02', 'marissa'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v11-interlude', 'ginger'), ['confirmed', 'ranoa-academy'])
+  assert.equal(location('v11-03', 'badigadi'), undefined)
+  assert.equal(location('v11-06', 'geese'), undefined)
+  assert.deepEqual(location('v11-07', 'geese'), ['estimated', 'rapan-surroundings'])
+  assert.deepEqual(location('v11-08', 'elinalise'), ['confirmed', 'ranoa-academy'])
+  assert.deepEqual(location('v11-09', 'elinalise'), ['confirmed', 'sharia-southwest-forest'])
+  assert.deepEqual(location('v11-10', 'rudeus'), ['confirmed', 'bazar-southern-desert'])
+  assert.deepEqual(location('v11-13', 'galban'), ['confirmed', 'bazar'])
+  assert.deepEqual(location('v11-14', 'rudeus'), ['confirmed', 'rapan'])
+  assert.deepEqual(location('v11-14', 'sylphiette'), ['estimated', 'sharia-surroundings'])
+  assert.deepEqual(location('v11-14', 'zenith'), ['estimated', 'rapan-surroundings'])
+  assert.equal(location('v11-14', 'tont'), undefined)
+  assert.deepEqual(location('v11-extra', 'rudeus'), ['confirmed', 'bazar-rapan-road'])
+  assert.deepEqual(location('v11-extra', 'norn'), ['confirmed', 'sharia'])
+  assert.deepEqual(location('v11-extra', 'cliff'), ['confirmed', 'sharia'])
+  assert.ok(at('v11-extra').moment.order < at('v11-14').moment.order)
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [

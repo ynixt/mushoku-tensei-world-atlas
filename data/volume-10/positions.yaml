@@ -668,7 +668,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-engagement"
-  through: "sharia-ruijerd-farewell"
+  through: "ranoa-teleportation-map"
   revealed: "v10-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
@@ -681,7 +681,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "ranoa-engagement"
-  through: "sharia-ruijerd-farewell"
+  through: "rapan-caravan-arrival"
   revealed: "v10-01"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
@@ -694,7 +694,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-wedding-reception"
-  through: "sharia-ruijerd-farewell"
+  through: "rapan-caravan-arrival"
   revealed: "v10-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
@@ -707,7 +707,7 @@
   target: "area"
   geometry: "sharia-surroundings"
   from: "sharia-wedding-reception"
-  through: "sharia-ruijerd-farewell"
+  through: "rapan-caravan-arrival"
   revealed: "v10-06"
   source:
     url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"

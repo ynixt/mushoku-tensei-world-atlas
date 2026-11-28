@@ -244,8 +244,8 @@ places:
     wiki: "https://mushokutensei.fandom.com/wiki/Rapan"
   - id: bazar
     name:
-      en-US: Bazar
-      pt-BR: Bazar
+      en-US: Bazaar
+      pt-BR: Bazaar
     description:
       en-US: The market marked south of Rapan on the reference map.
       pt-BR: O mercado indicado ao sul de Rapan no mapa de referência.
@@ -1445,6 +1445,69 @@ areas:
         - 0.11
       - - 0.037
         - 0.106
+  - id: "sharia-southwest-forest"
+    name:
+      en-US: "Forest southwest of Sharia"
+      pt-BR: "Floresta a sudoeste de Sharia"
+    polygon:
+      - - 0.112
+        - 0.178
+      - - 0.123
+        - 0.162
+      - - 0.142
+        - 0.159
+      - - 0.151
+        - 0.172
+      - - 0.139
+        - 0.191
+      - - 0.119
+        - 0.197
+  - id: "bazar-southern-desert"
+    name:
+      en-US: "Bazaar and the southern desert"
+      pt-BR: "Bazaar e o deserto ao sul"
+    polygon:
+      - - 0.26
+        - 0.935
+      - - 0.266
+        - 0.924
+      - - 0.281
+        - 0.921
+      - - 0.299
+        - 0.925
+      - - 0.298
+        - 0.935
+      - - 0.28
+        - 0.946
+      - - 0.27
+        - 0.95
+      - - 0.262
+        - 0.943
+  - id: "bazar-rapan-road"
+    name:
+      en-US: "Bazaar–Rapan caravan route"
+      pt-BR: "Rota das caravanas entre Bazaar e Rapan"
+    polygon:
+      - - 0.279
+        - 0.926
+      - - 0.287
+        - 0.916
+      - - 0.285
+        - 0.905
+      - - 0.278
+        - 0.893
+      - - 0.287
+        - 0.885
+      - - 0.305
+        - 0.895
+      - - 0.32
+        - 0.906
+      - - 0.313
+        - 0.922
+      - - 0.303
+        - 0.93
+      - - 0.289
+        - 0.931
 characters:
   - id: "laws"
     name:
@@ -1881,6 +1944,41 @@ characters:
       en-US: "Auber Corbett"
       pt-BR: "Auber Corbett"
     wiki: "https://mushokutensei.fandom.com/wiki/Auber_Corvette"
+  - id: "marissa"
+    name:
+      en-US: "Marissa"
+      pt-BR: "Marissa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Melissa"
+  - id: "norn-teacher"
+    name:
+      en-US: "Norn’s teacher"
+      pt-BR: "Professora de Norn"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Sharia"
+  - id: "norn-classmate"
+    name:
+      en-US: "Norn’s classmate"
+      pt-BR: "Colega de turma de Norn"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Sharia"
+  - id: "galban"
+    name:
+      en-US: "Galban"
+      pt-BR: "Galban"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Galban"
+  - id: "balibadom"
+    name:
+      en-US: "Balibadom"
+      pt-BR: "Balibadom"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Balibadom"
+  - id: "carmelita"
+    name:
+      en-US: "Carmelita"
+      pt-BR: "Carmelita"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Carmelita"
+  - id: "tont"
+    name:
+      en-US: "Greatblade Tont"
+      pt-BR: "Grandespada Tont"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Begaritt_Continent"
 territories:
   - id: "asura-kingdom"
     name:
