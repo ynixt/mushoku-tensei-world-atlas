@@ -5,6 +5,7 @@ const text = z.string().trim().min(1)
 const localized = z.strictObject({ 'en-US': text, 'pt-BR': text.optional() })
 const source = z.strictObject({ url: z.url({ protocol: /^https$/ }), locator: text })
 const wiki = z.url({ protocol: /^https$/, hostname: /^mushokutensei\.fandom\.com$/ })
+const alias = z.strictObject({ name: localized, wiki }).optional()
 const year = z.number().int().positive().max(9999)
 const month = z.number().int().min(1).max(12)
 const datePoint = z.strictObject({ year, month: month.optional() })
@@ -51,11 +52,11 @@ export const volumeSections = {
   positions: z.array(z.discriminatedUnion('certainty', [
     z.strictObject({
       character: id, certainty: z.literal('confirmed'), target: z.enum(['place', 'area']),
-      geometry: id, ...evidence,
+      geometry: id, alias, ...evidence,
     }),
     z.strictObject({
       character: id, certainty: z.literal('estimated'), target: z.literal('area'),
-      geometry: id, reason: localized, ...evidence,
+      geometry: id, reason: localized, alias, ...evidence,
     }),
   ])).default([]),
 }

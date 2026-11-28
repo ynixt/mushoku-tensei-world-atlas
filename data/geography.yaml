@@ -860,6 +860,115 @@ areas:
         - 0.22
       - - 0.066
         - 0.205
+  - id: "wind-port-surroundings"
+    name:
+      en-US: "Wind Port and surroundings"
+      pt-BR: "Porto Vento e arredores"
+    polygon:
+      - - 0.878
+        - 0.525
+      - - 0.897
+        - 0.519
+      - - 0.907
+        - 0.529
+      - - 0.901
+        - 0.551
+      - - 0.894
+        - 0.559
+      - - 0.881
+        - 0.548
+  - id: "wind-zant-crossing"
+    name:
+      en-US: "Wind Port–Zant Port crossing"
+      pt-BR: "Travessia entre Porto Vento e Porto Zant"
+    polygon:
+      - - 0.884
+        - 0.554
+      - - 0.901
+        - 0.559
+      - - 0.902
+        - 0.576
+      - - 0.886
+        - 0.598
+      - - 0.869
+        - 0.604
+      - - 0.858
+        - 0.585
+      - - 0.865
+        - 0.568
+  - id: "zant-surroundings"
+    name:
+      en-US: "Zant Port and surrounding forest"
+      pt-BR: "Porto Zant e floresta nos arredores"
+    polygon:
+      - - 0.866
+        - 0.597
+      - - 0.877
+        - 0.583
+      - - 0.89
+        - 0.594
+      - - 0.9
+        - 0.619
+      - - 0.9
+        - 0.636
+      - - 0.88
+        - 0.64
+      - - 0.866
+        - 0.63
+  - id: "dedoldia-surroundings"
+    name:
+      en-US: "Dedoldia Village and surrounding forest"
+      pt-BR: "Vilarejo Doldia e floresta nos arredores"
+    polygon:
+      - - 0.897
+        - 0.644
+      - - 0.919
+        - 0.64
+      - - 0.935
+        - 0.667
+      - - 0.937
+        - 0.683
+      - - 0.912
+        - 0.688
+      - - 0.891
+        - 0.681
+      - - 0.891
+        - 0.658
+  - id: "holy-sword-highway"
+    name:
+      en-US: "Holy Sword Highway through the Great Forest"
+      pt-BR: "Estrada da Espada Sagrada na Grande Floresta"
+    polygon:
+      - - 0.903
+        - 0.644
+      - - 0.918
+        - 0.655
+      - - 0.911
+        - 0.669
+      - - 0.888
+        - 0.665
+      - - 0.888
+        - 0.686
+      - - 0.879
+        - 0.714
+      - - 0.87
+        - 0.748
+      - - 0.85
+        - 0.786
+      - - 0.84
+        - 0.816
+      - - 0.824
+        - 0.814
+      - - 0.834
+        - 0.783
+      - - 0.854
+        - 0.742
+      - - 0.868
+        - 0.683
+      - - 0.87
+        - 0.653
+      - - 0.891
+        - 0.646
 characters:
   - id: "laws"
     name:
@@ -1021,6 +1130,81 @@ characters:
       en-US: Derrick Redbat
       pt-BR: Derrick Redbat
     wiki: https://mushokutensei.fandom.com/wiki/Derrick_Redbat
+  - id: "elinalise"
+    name:
+      en-US: "Elinalise Dragonroad"
+      pt-BR: "Elinalise Dragonroad"
+    wiki: "https://mushokutensei.fandom.com/wiki/Elinalise_Dragonroad"
+  - id: "talhand"
+    name:
+      en-US: "Talhand"
+      pt-BR: "Talhand"
+    wiki: "https://mushokutensei.fandom.com/wiki/Talhand"
+  - id: "gallus"
+    name:
+      en-US: "Gallus Cleaner"
+      pt-BR: "Gallus Cleaner"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gallus_Cleaner"
+  - id: "geese"
+    name:
+      en-US: "Geese Nukadia"
+      pt-BR: "Geese Nukadia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Geese_Nukadia"
+  - id: "gustav"
+    name:
+      en-US: "Gustav Dedoldia"
+      pt-BR: "Gustav Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gustav_Dedoldia"
+  - id: "gyes"
+    name:
+      en-US: "Gyes Dedoldia"
+      pt-BR: "Gyes Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gyes_Dedoldia"
+  - id: "minitona"
+    name:
+      en-US: "Minitona Dedoldia"
+      pt-BR: "Minitona Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minitona_Dedoldia"
+  - id: "tersena"
+    name:
+      en-US: "Tersena Adoldia"
+      pt-BR: "Tersena Adoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Tersena_Adoldia"
+  - id: "sacred-beast"
+    name:
+      en-US: "Sacred Beast"
+      pt-BR: "Fera Sagrada"
+    wiki: "https://mushokutensei.fandom.com/wiki/Leo"
+  - id: "gimbal"
+    name:
+      en-US: "Gimbal"
+      pt-BR: "Gimbal"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_4/Summary#Chapter_8:_Fire_Emergency"
+  - id: "laklana"
+    name:
+      en-US: "Laklana"
+      pt-BR: "Laklana"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Laklana"
+  - id: "pilemon"
+    name:
+      en-US: "Pilemon Notos Greyrat"
+      pt-BR: "Pilemon Notos Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pilemon_Notos_Greyrat"
+  - id: "grabel"
+    name:
+      en-US: "Grabel Zafin Asura"
+      pt-BR: "Grabel Zafin Asura"
+    wiki: "https://mushokutensei.fandom.com/wiki/Grabel_Zafin_Asura"
+  - id: "darius"
+    name:
+      en-US: "Darius Silva Ganius"
+      pt-BR: "Darius Silva Ganius"
+    wiki: "https://mushokutensei.fandom.com/wiki/Darius_Silva_Ganius"
+  - id: "nights-eye-crow"
+    name:
+      en-US: "Nights Eye Crow"
+      pt-BR: "Corvo do Olho Noturno"
+    wiki: "https://mushokutensei.fandom.com/wiki/Guardian_Fitz"
 territories:
   - id: "asura-kingdom"
     name:

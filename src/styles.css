@@ -54,6 +54,10 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 .identity p { margin: 0 0 3px; font-size: .64rem; color: var(--gold); text-transform: uppercase; letter-spacing: .19em; }
 .identity h1 { margin: 0; font: 400 1.55rem/.99 var(--serif); }
 .field select { min-height: 38px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); padding: 0 10px; font-size: .83rem; }
+.masthead-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.github-star { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 10px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); font-size: .83rem; text-decoration: none; }
+.github-star span { color: var(--gold); font-size: 1.15rem; line-height: 1; }
+.github-star:hover { background: #30362d; border-color: var(--gold); }
 
 .atlas-grid { position: relative; display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: 'map' 'timeline'; min-height: 0; }
 .map-panel { grid-area: map; min-width: 0; min-height: 0; }
@@ -221,7 +225,7 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 }
 
 @media (max-width: 640px) {
-  .masthead { padding: 8px 10px; }
+  .masthead { flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
   .identity { gap: 9px; }
   .identity h1 { font-size: 1.47rem; }
   .identity-mark { width: 32px; height: 32px; font-size: 25px; }

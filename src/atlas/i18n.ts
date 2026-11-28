@@ -3,6 +3,7 @@ import type { Language, Localized } from './types'
 const english = {
   atlas: 'World Atlas',
   language: 'Language',
+  starOnGitHub: 'Star the project on GitHub',
   map: 'World map',
   timeline: 'Chapter timeline',
   volume: 'Volume',
@@ -66,6 +67,7 @@ type Message = keyof typeof english
 const portuguese: Partial<Record<Message, string>> = {
   atlas: 'Atlas do mundo',
   language: 'Idioma',
+  starOnGitHub: 'Dar uma estrela ao projeto no GitHub',
   map: 'Mapa-múndi',
   timeline: 'Linha do tempo por capítulo',
   volume: 'Volume',

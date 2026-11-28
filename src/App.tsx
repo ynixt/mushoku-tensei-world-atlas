@@ -24,12 +24,24 @@ export function App() {
           <span className="identity-mark" aria-hidden="true">✧</span>
           <div><p>Mushoku Tensei</p><h1>{t('atlas')}</h1></div>
         </div>
-        <div className="field language-field">
-          <label className="sr-only" htmlFor="atlas-language">{t('language')}</label>
-          <select id="atlas-language" value={language} onChange={event => setLanguage(event.target.value as Language)}>
-            <option value="en-US">English</option>
-            <option value="pt-BR">Português</option>
-          </select>
+        <div className="masthead-actions">
+          <div className="field language-field">
+            <label className="sr-only" htmlFor="atlas-language">{t('language')}</label>
+            <select id="atlas-language" value={language} onChange={event => setLanguage(event.target.value as Language)}>
+              <option value="en-US">English</option>
+              <option value="pt-BR">Português</option>
+            </select>
+          </div>
+          <a
+            className="github-star"
+            href="https://github.com/ynixt/mushoku-tensei-world-atlas"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t('starOnGitHub')}
+            title={t('starOnGitHub')}
+          >
+            <span aria-hidden="true">☆</span> GitHub
+          </a>
         </div>
       </header>
       <MapViewport language={language} places={places} groups={groupPositions(atlas, positions)} territories={atlas.territories}>

@@ -30,7 +30,10 @@ export function groupPositions(atlas: Atlas, positions: Position[]): PositionGro
       polygon!.reduce((sum, [x]) => sum + x, 0) / polygon!.length,
       polygon!.reduce((sum, [, y]) => sum + y, 0) / polygon!.length,
     ]
-    const characters = group.map(({ character }) => atlas.characters.find(item => item.id === character)!)
+    const characters = group.map(({ character, alias }) => ({
+      ...atlas.characters.find(item => item.id === character)!,
+      ...alias,
+    }))
     const reasons = group.flatMap(position => position.certainty === 'estimated' ? [position.reason] : [])
     const distinctReasons = [...new Map(reasons.map(reason => [JSON.stringify(reason), reason])).values()]
     return { id, label: (place ?? area)!.name, point, polygon, certainty, characters, reasons: distinctReasons }

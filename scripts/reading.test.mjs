@@ -125,6 +125,41 @@ test('the volume 2 residence estimates persist through Roa and stop at the telep
   assert.ok(at('v3-02').some(position => position.character === 'roxy' && position.geometry === 'central-continent' && position.certainty === 'estimated'))
 })
 
+test('volume 4 follows the crossing, rescue and departure while hometown estimates persist', () => {
+  const atlas = loadAtlas()
+  const resolve = createReadingIndex(atlas)
+  const at = id => resolve(atlas.chapters.findIndex(chapter => chapter.id === id))
+  const position = (id, character) => {
+    const { certainty, geometry } = at(id).positions.find(item => item.character === character)
+    return [certainty, geometry]
+  }
+
+  assert.ok(at('v4-side').moment.order < at('v4-03').moment.order)
+  assert.equal(at('v4-03').positions.some(({ character }) => character === 'roxy'), false)
+  assert.deepEqual(position('v4-side', 'roxy'), ['confirmed', 'wind-port'])
+  assert.deepEqual(position('v4-04', 'rudeus'), ['confirmed', 'wind-zant-crossing'])
+  assert.deepEqual(position('v4-04', 'ruijerd'), ['estimated', 'wind-zant-crossing'])
+  assert.deepEqual(position('v4-05', 'ruijerd'), ['confirmed', 'zant-surroundings'])
+  assert.deepEqual(position('v4-06', 'minitona'), ['confirmed', 'zant-surroundings'])
+  assert.deepEqual(position('v4-07', 'minitona'), ['estimated', 'dedoldia-surroundings'])
+  assert.deepEqual(position('v4-08', 'gallus'), ['confirmed', 'dedoldia-surroundings'])
+  assert.equal(at('v4-09').positions.some(({ character }) => character === 'gallus'), false)
+  assert.deepEqual(position('v4-09', 'minitona'), ['confirmed', 'dedoldia'])
+  assert.deepEqual(position('v4-10', 'minitona'), ['estimated', 'dedoldia-surroundings'])
+  assert.deepEqual(position('v4-10', 'geese'), ['confirmed', 'holy-sword-highway'])
+  assert.deepEqual(position('v4-10', 'norn'), ['estimated', 'millis-continent'])
+  assert.deepEqual(position('v4-10', 'rokkus'), ['estimated', 'migurd-surroundings'])
+
+  const court = at('v4-extra')
+  const palace = groupPositions(atlas, court.positions).find(group => group.id === 'position-confirmed-place-ars')
+  assert.ok(court.moment.order < at('v4-10').moment.order)
+  assert.equal(at('v4-10').positions.some(({ character }) => character === 'sylphiette'), false)
+  assert.deepEqual(palace.characters.find(character => character.id === 'sylphiette').name, {
+    'en-US': 'Fitz', 'pt-BR': 'Fitz',
+  })
+  assert.match(palace.characters.find(character => character.id === 'sylphiette').wiki, /Guardian_Fitz$/)
+})
+
 test('with identical month and year labels, validity, revelation, and certainty still determine the result', () => {
   const date = { kind: 'month', year: 417, month: 3 }
   const chapters = [
